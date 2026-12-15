@@ -1,0 +1,5 @@
+Answers TC R2-4b and R3-M5 (L2 refill and stall growth could be packing buffers rather than pool synchronisation; the paper does not separate them).
+Measures: E4a's perf-stat protocol (startup run subtracted, six hardware events, spin-wait on and off, 1 and 4 threads) on synthetic stacks of 8 or 48 pointwise convolutions at 28x28 with 32, 96 or 256 channels, 3 reps shuffled (seed 3300+rep), 2400 MHz pinned. The added count per layer, read against C, splits per-region (synchronisation) overhead from work-proportional (packing or operand duplication) overhead.
+Expected: about 20 min (72 counted cells). MAX_MIN 45. Writes results/packsync.jsonl, meta.json (built-model sha256/bytes, runner sha256), snapshots.txt, summary.txt. The models_tmp/ folder (about 17 MB) is deleted at exit.
+Feeds: Sec. VI "three cautions" paragraph, third caution (R33), slot 15 mechanism wording, and the Table tab:spin discussion (R29).
+Limits: synthetic graphs, not the nine networks; packing buffers and operand duplication across private L2s stay together (ORT build is stripped, so no symbol-level attribution).

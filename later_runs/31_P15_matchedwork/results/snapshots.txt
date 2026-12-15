@@ -1,0 +1,2 @@
+[2026-12-03T21:29:40Z] SNAP start temp=47.2'C throttled=0x0 frequency(0)=2400033792 gov=performance min=1500000 max=2400000 load=0.26 1.25 1.55 memavail_kB=1851632 disk_free_MB=1297
+[2026-12-03T21:47:01Z] SNAP end temp=51.6'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=1.34 1.82 1.84 memavail_kB=1841808 disk_free_MB=1297

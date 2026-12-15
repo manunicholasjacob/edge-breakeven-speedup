@@ -1,0 +1,43 @@
+[2026-12-03T23:11:05Z] SNAP start temp=46.1'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=0.30 1.14 1.34 memavail_kB=1847040 disk_free_MB=1297
+[2026-12-03T23:11:06Z] pinned: gov=performance min=2400000 max=2400000 cur=2400000
+[2026-12-03T23:11:06Z] cotenant_ws start
+[0;93m2026-12-03 23:11:06.275692303 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "idle", "tag": "start", "P_mean_W": 1.8888038862323238}
+{"stage": "cotenant_ws", "cond": "infer1_alone", "rep": 1, "lat_median_ms": 131.0736449668184, "P_mean_W": 3.598678180481366}
+{"stage": "cotenant_ws", "cond": "cpu3_alone", "rep": 1, "P_mean_W": 4.094035830453143, "hog_bogo_per_inst_s": 182.21185876082612}
+{"stage": "cotenant_ws", "cond": "matrix3_alone", "rep": 1, "P_mean_W": 5.036406158915946, "hog_bogo_per_inst_s": 35.02447708055185}
+{"stage": "cotenant_ws", "cond": "infer4_alone", "rep": 1, "lat_median_ms": 50.53909297566861, "P_mean_W": 6.8216999756389125}
+{"stage": "cotenant_ws", "cond": "stream3_alone", "rep": 1, "P_mean_W": 4.094134376075553, "hog_bogo_per_inst_s": 39.55970647098065}
+{"stage": "cotenant_ws", "cond": "infer1_plus_matrix", "rep": 1, "lat_median_ms": 136.14544499432668, "P_mean_W": 6.441215206532089, "hog_bogo_per_inst_s": 32.78831480270329}
+{"stage": "cotenant_ws", "cond": "infer1_plus_cpu", "rep": 1, "lat_median_ms": 133.401824044995, "P_mean_W": 5.71675785400225, "hog_bogo_per_inst_s": 180.09228740936058}
+{"stage": "cotenant_ws", "cond": "infer1_plus_stream", "rep": 1, "lat_median_ms": 537.4534820439294, "P_mean_W": 4.565878288574634, "hog_bogo_per_inst_s": 31.448473673427575}
+{"stage": "cotenant_ws", "cond": "infer1_plus_stream", "rep": 2, "lat_median_ms": 524.9484009691514, "P_mean_W": 4.5856899002234375, "hog_bogo_per_inst_s": 31.463777352878694}
+{"stage": "cotenant_ws", "cond": "infer4_alone", "rep": 2, "lat_median_ms": 50.110036972910166, "P_mean_W": 6.938695497874162}
+{"stage": "cotenant_ws", "cond": "infer1_plus_cpu", "rep": 2, "lat_median_ms": 134.36890504090115, "P_mean_W": 5.761120389155176, "hog_bogo_per_inst_s": 180.67410811993872}
+{"stage": "cotenant_ws", "cond": "matrix3_alone", "rep": 2, "P_mean_W": 4.972670297327744, "hog_bogo_per_inst_s": 34.979973297730304}
+{"stage": "cotenant_ws", "cond": "infer1_alone", "rep": 2, "lat_median_ms": 130.8772080228664, "P_mean_W": 3.572018691126969}
+{"stage": "cotenant_ws", "cond": "stream3_alone", "rep": 2, "P_mean_W": 4.0807828786432445, "hog_bogo_per_inst_s": 39.55970647098065}
+{"stage": "cotenant_ws", "cond": "infer1_plus_matrix", "rep": 2, "lat_median_ms": 137.17575202463195, "P_mean_W": 6.551153939054638, "hog_bogo_per_inst_s": 32.56679807271134}
+{"stage": "cotenant_ws", "cond": "cpu3_alone", "rep": 2, "P_mean_W": 4.098263408592552, "hog_bogo_per_inst_s": 182.21185876082612}
+{"stage": "cotenant_ws", "cond": "infer4_alone", "rep": 3, "lat_median_ms": 50.61111500253901, "P_mean_W": 6.883681485017901}
+{"stage": "cotenant_ws", "cond": "matrix3_alone", "rep": 3, "P_mean_W": 5.038514600892729, "hog_bogo_per_inst_s": 35.046728971962615}
+{"stage": "cotenant_ws", "cond": "infer1_plus_matrix", "rep": 3, "lat_median_ms": 135.98962099058554, "P_mean_W": 6.610591239180154, "hog_bogo_per_inst_s": 32.65216435948143}
+{"stage": "cotenant_ws", "cond": "infer1_plus_cpu", "rep": 3, "lat_median_ms": 132.90872098878026, "P_mean_W": 5.673161942569834, "hog_bogo_per_inst_s": 180.16905071521455}
+{"stage": "cotenant_ws", "cond": "cpu3_alone", "rep": 3, "P_mean_W": 4.049869516681493, "hog_bogo_per_inst_s": 182.09054593874836}
+{"stage": "cotenant_ws", "cond": "infer1_alone", "rep": 3, "lat_median_ms": 130.943676980678, "P_mean_W": 3.5335376175995057}
+{"stage": "cotenant_ws", "cond": "infer1_plus_stream", "rep": 3, "lat_median_ms": 540.3703289921395, "P_mean_W": 4.589568129130391, "hog_bogo_per_inst_s": 31.516636048173098}
+{"stage": "cotenant_ws", "cond": "stream3_alone", "rep": 3, "P_mean_W": 4.031822248679408, "hog_bogo_per_inst_s": 39.54161103693814}
+{"stage": "cotenant_ws", "cond": "infer1_plus_stream", "rep": 4, "lat_median_ms": 558.0021200003102, "P_mean_W": 4.492858614386625, "hog_bogo_per_inst_s": 31.625514403292183}
+{"stage": "cotenant_ws", "cond": "infer1_plus_matrix", "rep": 4, "lat_median_ms": 137.1461469680071, "P_mean_W": 6.518664892292815, "hog_bogo_per_inst_s": 32.47975486977457}
+{"stage": "cotenant_ws", "cond": "matrix3_alone", "rep": 4, "P_mean_W": 5.06442390051102, "hog_bogo_per_inst_s": 34.957721406319536}
+{"stage": "cotenant_ws", "cond": "infer1_alone", "rep": 4, "lat_median_ms": 130.97896601539105, "P_mean_W": 3.535408786822647}
+{"stage": "cotenant_ws", "cond": "cpu3_alone", "rep": 4, "P_mean_W": 4.070251563716586, "hog_bogo_per_inst_s": 182.21185876082612}
+{"stage": "cotenant_ws", "cond": "stream3_alone", "rep": 4, "P_mean_W": 3.9321927424573917, "hog_bogo_per_inst_s": 39.6708917055815}
+{"stage": "cotenant_ws", "cond": "infer4_alone", "rep": 4, "lat_median_ms": 50.59441301273182, "P_mean_W": 6.8260241823883545}
+{"stage": "cotenant_ws", "cond": "infer1_plus_cpu", "rep": 4, "lat_median_ms": 133.6895150016062, "P_mean_W": 5.5332517776236125, "hog_bogo_per_inst_s": 179.9342105263158}
+{"stage": "idle", "tag": "end", "P_mean_W": 2.0188857243069016}
+cells=32 errors=0
+[2026-12-03T23:23:08Z] cotenant_ws.py rc=0
+[2026-12-03T23:23:08Z] cleanup (rc=0)
+[2026-12-03T23:23:10Z] SNAP end temp=50.5'C throttled=0x0 frequency(0)=2400020480 gov=performance min=1500000 max=2400000 load=2.02 2.50 2.10 memavail_kB=1833248 disk_free_MB=1297
+[2026-12-03T23:23:10Z] DONE written

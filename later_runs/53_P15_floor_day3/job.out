@@ -1,0 +1,102 @@
+[2026-12-05T15:05:57Z] SNAP start temp=46.6'C throttled=0x0 frequency(0)=2400020480 gov=performance min=1500000 max=2400000 load=0.00 0.00 0.00 memavail_kB=1776720 disk_free_MB=7577
+[2026-12-05T15:05:59Z] pinned: gov=performance min=2400000 max=2400000 cur=2400000
+[2026-12-05T15:05:59Z] SNAP session1 temp=46.6'C throttled=0x0 frequency(0)=2400020480 gov=performance min=2400000 max=2400000 load=0.00 0.00 0.00 memavail_kB=1764848 disk_free_MB=7577
+[2026-12-05T15:05:59Z] session 1 start
+[0;93m2026-12-05 15:05:59.180843087 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 1, "precondition": "rest"}
+{"stage": "floor", "session": 1, "window": "pinned_2400", "P_mean_W": 1.705677750281149}
+{"stage": "floor", "session": 1, "window": "ondemand", "P_mean_W": 1.4773847343276683}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.61104399821488, "P_mean_W": 3.3441847885910154}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 50.876068002253305, "P_mean_W": 6.714043021330776}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.09681699873181, "P_mean_W": 6.234090226614372}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 140.06429899745854, "P_mean_W": 3.323769712618252}
+{"stage": "session_summary", "session": 1, "floor_pinned_W": 1.705677750281149, "floor_ondemand_W": 1.4773847343276683}
+[2026-12-05T15:08:28Z] session 1 rc=0
+[2026-12-05T15:08:28Z] SNAP session2 temp=49.4'C throttled=0x0 frequency(0)=2400033792 gov=performance min=2400000 max=2400000 load=1.63 0.50 0.17 memavail_kB=1772608 disk_free_MB=7577
+[2026-12-05T15:08:28Z] session 2 start
+[0;93m2026-12-05 15:08:28.359894946 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 2, "precondition": "rest"}
+{"stage": "floor", "session": 2, "window": "pinned_2400", "P_mean_W": 1.8977888778063903}
+{"stage": "floor", "session": 2, "window": "ondemand", "P_mean_W": 1.619913446370698}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.9382170002209, "P_mean_W": 3.2046254076778107}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.42183200264117, "P_mean_W": 6.360875323340788}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 51.44200900394935, "P_mean_W": 6.579990737649145}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 139.863748998323, "P_mean_W": 2.9931525502513567}
+{"stage": "session_summary", "session": 2, "floor_pinned_W": 1.8977888778063903, "floor_ondemand_W": 1.619913446370698}
+[2026-12-05T15:10:57Z] session 2 rc=0
+[2026-12-05T15:10:57Z] SNAP session3 temp=49.4'C throttled=0x0 frequency(0)=2400023808 gov=performance min=2400000 max=2400000 load=1.25 0.69 0.29 memavail_kB=1775920 disk_free_MB=7577
+[2026-12-05T15:10:57Z] session 3 start
+[0;93m2026-12-05 15:10:57.557009395 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 3, "precondition": "load"}
+{"stage": "floor", "session": 3, "window": "ondemand", "P_mean_W": 1.4819492310555835}
+{"stage": "floor", "session": 3, "window": "pinned_2400", "P_mean_W": 1.7808413564895256}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.460761996801, "P_mean_W": 3.3293474873300015}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 139.69611100037582, "P_mean_W": 3.010795817563917}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 52.792807000514586, "P_mean_W": 6.5706742075021936}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 50.17866699927254, "P_mean_W": 6.656221772643251}
+{"stage": "session_summary", "session": 3, "floor_pinned_W": 1.7808413564895256, "floor_ondemand_W": 1.4819492310555835}
+[2026-12-05T15:13:01Z] session 3 rc=0
+[2026-12-05T15:13:01Z] SNAP session4 temp=52.7'C throttled=0x0 frequency(0)=2400030464 gov=performance min=2400000 max=2400000 load=1.65 1.01 0.46 memavail_kB=1767488 disk_free_MB=7577
+[2026-12-05T15:13:01Z] session 4 start
+[0;93m2026-12-05 15:13:01.788088888 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 4, "precondition": "rest"}
+{"stage": "floor", "session": 4, "window": "pinned_2400", "P_mean_W": 1.6980355245262166}
+{"stage": "floor", "session": 4, "window": "ondemand", "P_mean_W": 1.6291888684984759}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.322194995416794, "P_mean_W": 6.6443672278759}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 140.09667900245404, "P_mean_W": 3.1452626675997646}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 51.167539000744, "P_mean_W": 6.361241864311867}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.81220000458416, "P_mean_W": 3.2326467663650433}
+{"stage": "session_summary", "session": 4, "floor_pinned_W": 1.6980355245262166, "floor_ondemand_W": 1.6291888684984759}
+[2026-12-05T15:15:30Z] session 4 rc=0
+[2026-12-05T15:15:30Z] SNAP session5 temp=48.3'C throttled=0x0 frequency(0)=2400033792 gov=performance min=2400000 max=2400000 load=1.58 1.10 0.56 memavail_kB=1754848 disk_free_MB=7577
+[2026-12-05T15:15:30Z] session 5 start
+[0;93m2026-12-05 15:15:30.954847735 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 5, "precondition": "load"}
+{"stage": "floor", "session": 5, "window": "ondemand", "P_mean_W": 1.4636632628451196}
+{"stage": "floor", "session": 5, "window": "pinned_2400", "P_mean_W": 1.7215952120829632}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 139.74624699767446, "P_mean_W": 3.1439440199411575}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.07121000078041, "P_mean_W": 6.651704318588001}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.48765700659715, "P_mean_W": 3.429618986947901}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 51.22642600326799, "P_mean_W": 6.483340033218908}
+{"stage": "session_summary", "session": 5, "floor_pinned_W": 1.7215952120829632, "floor_ondemand_W": 1.4636632628451196}
+[2026-12-05T15:17:35Z] session 5 rc=0
+[2026-12-05T15:17:35Z] SNAP session6 temp=51.0'C throttled=0x0 frequency(0)=2400030464 gov=performance min=2400000 max=2400000 load=1.83 1.35 0.73 memavail_kB=1770768 disk_free_MB=7577
+[2026-12-05T15:17:35Z] session 6 start
+[0;93m2026-12-05 15:17:35.298813606 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 6, "precondition": "rest"}
+{"stage": "floor", "session": 6, "window": "pinned_2400", "P_mean_W": 1.7544904389570135}
+{"stage": "floor", "session": 6, "window": "ondemand", "P_mean_W": 1.521143696034559}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.43182100477861, "P_mean_W": 6.504779540207031}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 139.78302000032272, "P_mean_W": 3.4476238409719104}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.72770899452735, "P_mean_W": 3.5003967502905526}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 50.787756001227535, "P_mean_W": 6.612379288071307}
+{"stage": "session_summary", "session": 6, "floor_pinned_W": 1.7544904389570135, "floor_ondemand_W": 1.521143696034559}
+[2026-12-05T15:20:02Z] session 6 rc=0
+[2026-12-05T15:20:02Z] SNAP session7 temp=50.5'C throttled=0x0 frequency(0)=2400023808 gov=performance min=2400000 max=2400000 load=1.49 1.27 0.79 memavail_kB=1775616 disk_free_MB=7577
+[2026-12-05T15:20:02Z] session 7 start
+[0;93m2026-12-05 15:20:02.412420599 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 7, "precondition": "load"}
+{"stage": "floor", "session": 7, "window": "ondemand", "P_mean_W": 1.497867966384183}
+{"stage": "floor", "session": 7, "window": "pinned_2400", "P_mean_W": 1.7349580793164137}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 140.06501699623186, "P_mean_W": 2.946738111837999}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 51.31505300232675, "P_mean_W": 6.616519692489708}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.76970700058155, "P_mean_W": 3.4620247741769203}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 53.01461400085827, "P_mean_W": 6.45886922851253}
+{"stage": "session_summary", "session": 7, "floor_pinned_W": 1.7349580793164137, "floor_ondemand_W": 1.497867966384183}
+[2026-12-05T15:22:06Z] session 7 rc=0
+[2026-12-05T15:22:06Z] SNAP session8 temp=51.0'C throttled=0x0 frequency(0)=2400020480 gov=performance min=2400000 max=2400000 load=1.60 1.39 0.89 memavail_kB=1765968 disk_free_MB=7577
+[2026-12-05T15:22:06Z] session 8 start
+[0;93m2026-12-05 15:22:06.678052812 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "session_start", "session": 8, "precondition": "load"}
+{"stage": "floor", "session": 8, "window": "ondemand", "P_mean_W": 1.4839013578546612}
+{"stage": "floor", "session": 8, "window": "pinned_2400", "P_mean_W": 1.7460704768832964}
+{"stage": "cell", "model": "googlenet-12", "threads": 1, "lat_median_ms": 139.73395799985155, "P_mean_W": 3.156874169679936}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 1, "lat_median_ms": 130.7032410040847, "P_mean_W": 3.193541702335349}
+{"stage": "cell", "model": "resnet18-v1-7", "threads": 4, "lat_median_ms": 49.84554700058652, "P_mean_W": 6.834734928520514}
+{"stage": "cell", "model": "googlenet-12", "threads": 4, "lat_median_ms": 52.60922299930826, "P_mean_W": 6.371943310094739}
+{"stage": "session_summary", "session": 8, "floor_pinned_W": 1.7460704768832964, "floor_ondemand_W": 1.4839013578546612}
+[2026-12-05T15:24:10Z] session 8 rc=0
+[2026-12-05T15:24:10Z] sessions=8 failed=0
+[2026-12-05T15:24:10Z] cleanup (rc=0)
+[2026-12-05T15:24:12Z] SNAP end temp=49.9'C throttled=0x0 frequency(0)=2400033792 gov=performance min=1500000 max=2400000 load=1.91 1.52 1.01 memavail_kB=1768784 disk_free_MB=7577
+[2026-12-05T15:24:12Z] DONE written

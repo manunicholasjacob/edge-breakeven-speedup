@@ -1,0 +1,94 @@
+[2026-12-03T21:29:40Z] SNAP start temp=47.2'C throttled=0x0 frequency(0)=2400033792 gov=performance min=1500000 max=2400000 load=0.26 1.25 1.55 memavail_kB=1851632 disk_free_MB=1297
+[2026-12-03T21:29:41Z] pinned: gov=performance min=2400000 max=2400000 cur=2400000
+[2026-12-03T21:29:41Z] matchedwork start
+[0;93m2026-12-03 21:29:42.222264123 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+built 112 32 1.849688064
+built 56 64 1.849688064
+built 28 128 1.849688064
+built 14 256 1.849688064
+built 7 512 1.849688064
+{"stage": "idle", "tag": "start", "P_mean_W": 1.8144131166414055}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 2, "rep": 1, "lat_median_ms": 37.41115902084857, "P_mean_W": 5.384077203064441}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 4, "rep": 1, "lat_median_ms": 29.22179101733491, "P_mean_W": 6.5800546230884605}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 1, "rep": 1, "lat_median_ms": 64.20855002943426, "P_mean_W": 3.798292459406921}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 1, "rep": 1, "lat_median_ms": 67.15204403735697, "P_mean_W": 3.5898773081583597}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 2, "rep": 1, "lat_median_ms": 31.127260997891426, "P_mean_W": 4.960078771788878}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 2, "rep": 1, "lat_median_ms": 36.96713800309226, "P_mean_W": 5.052462652938297}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 2, "rep": 1, "lat_median_ms": 40.29794898815453, "P_mean_W": 4.735291168558996}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 2, "rep": 1, "lat_median_ms": 32.34195202821866, "P_mean_W": 5.123977093476732}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 4, "rep": 1, "lat_median_ms": 23.15946901217103, "P_mean_W": 7.324679284088207}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 4, "rep": 1, "lat_median_ms": 18.89865502016619, "P_mean_W": 7.7022654202928456}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 4, "rep": 1, "lat_median_ms": 16.912868013605475, "P_mean_W": 8.079001297208137}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 1, "rep": 1, "lat_median_ms": 72.65845703659579, "P_mean_W": 3.650335749348265}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 1, "rep": 1, "lat_median_ms": 60.20897795679048, "P_mean_W": 3.658537015577282}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 4, "rep": 1, "lat_median_ms": 31.536430993583053, "P_mean_W": 6.688791161640925}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 1, "rep": 1, "lat_median_ms": 69.2814799840562, "P_mean_W": 3.6979406431024895}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 4, "rep": 2, "lat_median_ms": 29.054809012450278, "P_mean_W": 6.674942343468406}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 4, "rep": 2, "lat_median_ms": 16.92631299374625, "P_mean_W": 8.258031899899288}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 4, "rep": 2, "lat_median_ms": 31.439597019925714, "P_mean_W": 6.704444869740649}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 2, "rep": 2, "lat_median_ms": 32.280342013109475, "P_mean_W": 5.073994978009047}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 1, "rep": 2, "lat_median_ms": 60.26764598209411, "P_mean_W": 3.652176230789042}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 1, "rep": 2, "lat_median_ms": 64.08175401156768, "P_mean_W": 3.6341508959648823}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 2, "rep": 2, "lat_median_ms": 37.26738097611815, "P_mean_W": 5.189031585559039}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 2, "rep": 2, "lat_median_ms": 40.433802001643926, "P_mean_W": 4.795608745123116}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 1, "rep": 2, "lat_median_ms": 69.09742503194138, "P_mean_W": 3.7823119161957424}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 2, "rep": 2, "lat_median_ms": 36.96515801129863, "P_mean_W": 5.00278493826781}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 1, "rep": 2, "lat_median_ms": 72.50484602991492, "P_mean_W": 3.4099234579066975}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 4, "rep": 2, "lat_median_ms": 23.72330497018993, "P_mean_W": 7.422606716870803}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 4, "rep": 2, "lat_median_ms": 19.005119043868035, "P_mean_W": 7.671712151460458}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 1, "rep": 2, "lat_median_ms": 67.16041697654873, "P_mean_W": 3.5793116316134936}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 2, "rep": 2, "lat_median_ms": 31.03513305541128, "P_mean_W": 5.161251990504925}
+{"stage": "idle", "tag": "after_rep2", "P_mean_W": 2.022382516242663}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 2, "rep": 3, "lat_median_ms": 40.304820984601974, "P_mean_W": 4.798938293055443}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 1, "rep": 3, "lat_median_ms": 64.21590398531407, "P_mean_W": 3.3617622945709935}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 1, "rep": 3, "lat_median_ms": 69.1090360051021, "P_mean_W": 3.78604960812483}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 2, "rep": 3, "lat_median_ms": 32.29937900323421, "P_mean_W": 5.136677773057003}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 4, "rep": 3, "lat_median_ms": 23.73615698888898, "P_mean_W": 7.175945748064147}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 1, "rep": 3, "lat_median_ms": 67.13143503293395, "P_mean_W": 3.5812443119412416}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 4, "rep": 3, "lat_median_ms": 30.56346398079768, "P_mean_W": 6.82051912879681}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 4, "rep": 3, "lat_median_ms": 29.372940014582127, "P_mean_W": 6.6035788544676235}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 2, "rep": 3, "lat_median_ms": 31.032875005621463, "P_mean_W": 5.25085099245619}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 2, "rep": 3, "lat_median_ms": 37.200638034846634, "P_mean_W": 5.24895530679613}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 2, "rep": 3, "lat_median_ms": 36.856277962215245, "P_mean_W": 4.93564851014978}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 4, "rep": 3, "lat_median_ms": 16.84757397742942, "P_mean_W": 8.30566524098861}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 1, "rep": 3, "lat_median_ms": 72.56081601371989, "P_mean_W": 3.4561872339546436}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 4, "rep": 3, "lat_median_ms": 19.152942986693233, "P_mean_W": 7.804303714690206}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 1, "rep": 3, "lat_median_ms": 60.26221998035908, "P_mean_W": 3.5237605823999503}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 1, "rep": 4, "lat_median_ms": 64.0630119596608, "P_mean_W": 3.549197437305622}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 1, "rep": 4, "lat_median_ms": 72.36126600764692, "P_mean_W": 3.4688304078219616}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 4, "rep": 4, "lat_median_ms": 16.937656968366355, "P_mean_W": 8.339090580735732}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 4, "rep": 4, "lat_median_ms": 23.647179012186825, "P_mean_W": 7.155210417785967}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 1, "rep": 4, "lat_median_ms": 67.11884500691667, "P_mean_W": 3.5587656623682986}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 2, "rep": 4, "lat_median_ms": 40.26424704352394, "P_mean_W": 4.800586038582125}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 1, "rep": 4, "lat_median_ms": 69.29955398663878, "P_mean_W": 3.647692761840791}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 2, "rep": 4, "lat_median_ms": 32.312818977516145, "P_mean_W": 5.127515221357883}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 4, "rep": 4, "lat_median_ms": 31.108656956348568, "P_mean_W": 6.788800189191582}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 1, "rep": 4, "lat_median_ms": 60.22712297271937, "P_mean_W": 3.5988294716557827}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 4, "rep": 4, "lat_median_ms": 19.067568005993962, "P_mean_W": 7.812165749675815}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 2, "rep": 4, "lat_median_ms": 37.2541060205549, "P_mean_W": 5.274118761015721}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 2, "rep": 4, "lat_median_ms": 31.013533007353544, "P_mean_W": 5.247626878818362}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 4, "rep": 4, "lat_median_ms": 28.929309046361595, "P_mean_W": 6.55824953478815}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 2, "rep": 4, "lat_median_ms": 36.880648985970765, "P_mean_W": 5.082500124684655}
+{"stage": "idle", "tag": "after_rep4", "P_mean_W": 1.9923171108289537}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 2, "rep": 5, "lat_median_ms": 40.410873014479876, "P_mean_W": 4.684987334446978}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 4, "rep": 5, "lat_median_ms": 16.91103895427659, "P_mean_W": 8.131961124341784}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 4, "rep": 5, "lat_median_ms": 28.879408026114106, "P_mean_W": 6.60756533819651}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 1, "rep": 5, "lat_median_ms": 60.260535043198615, "P_mean_W": 3.4749518992313617}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 1, "rep": 5, "lat_median_ms": 69.19222796568647, "P_mean_W": 3.7367062916572755}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 2, "rep": 5, "lat_median_ms": 37.32896700967103, "P_mean_W": 5.194726554620148}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 4, "rep": 5, "lat_median_ms": 18.999012012500316, "P_mean_W": 7.78077304430055}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 1, "rep": 5, "lat_median_ms": 64.23282501054928, "P_mean_W": 3.3692592119407276}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 2, "rep": 5, "lat_median_ms": 36.97886399459094, "P_mean_W": 5.126233014639741}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 1, "rep": 5, "lat_median_ms": 72.46470998506993, "P_mean_W": 3.5977487233824346}
+{"stage": "matchedwork", "hw": 14, "c": 256, "threads": 1, "rep": 5, "lat_median_ms": 67.4103939672932, "P_mean_W": 3.469821023299066}
+{"stage": "matchedwork", "hw": 7, "c": 512, "threads": 4, "rep": 5, "lat_median_ms": 30.52521904464811, "P_mean_W": 6.74412938985144}
+{"stage": "matchedwork", "hw": 112, "c": 32, "threads": 4, "rep": 5, "lat_median_ms": 22.946773970033973, "P_mean_W": 7.2527579969640605}
+{"stage": "matchedwork", "hw": 56, "c": 64, "threads": 2, "rep": 5, "lat_median_ms": 32.31830196455121, "P_mean_W": 5.163554359523549}
+{"stage": "matchedwork", "hw": 28, "c": 128, "threads": 2, "rep": 5, "lat_median_ms": 31.01282799616456, "P_mean_W": 5.166467598323358}
+{"stage": "idle", "tag": "end", "P_mean_W": 1.9098794206794698}
+cells=75 errors=0
+[2026-12-03T21:46:59Z] matchedwork.py rc=0
+96M	/home/manu/expq/jobs/31_P15_matchedwork/models_tmp
+[2026-12-03T21:46:59Z] cleanup (rc=0)
+[2026-12-03T21:47:01Z] SNAP end temp=51.6'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=1.34 1.82 1.84 memavail_kB=1841808 disk_free_MB=1297
+[2026-12-03T21:47:01Z] DONE written

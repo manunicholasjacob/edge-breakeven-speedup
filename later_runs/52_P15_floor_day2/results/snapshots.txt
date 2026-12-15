@@ -1,0 +1,10 @@
+[2026-12-04T15:03:17Z] SNAP start temp=47.2'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=0.00 0.00 0.00 memavail_kB=1839072 disk_free_MB=7594
+[2026-12-04T15:03:19Z] SNAP session1 temp=47.7'C throttled=0x0 frequency(0)=2400020480 gov=performance min=2400000 max=2400000 load=0.00 0.00 0.00 memavail_kB=1827024 disk_free_MB=7594
+[2026-12-04T15:05:48Z] SNAP session2 temp=49.9'C throttled=0x0 frequency(0)=2400020480 gov=performance min=2400000 max=2400000 load=1.47 0.45 0.16 memavail_kB=1828032 disk_free_MB=7594
+[2026-12-04T15:08:17Z] SNAP session3 temp=48.8'C throttled=0x0 frequency(0)=2400030464 gov=performance min=2400000 max=2400000 load=1.49 0.72 0.30 memavail_kB=1831408 disk_free_MB=7594
+[2026-12-04T15:10:22Z] SNAP session4 temp=52.1'C throttled=0x0 frequency(0)=2400030464 gov=performance min=2400000 max=2400000 load=1.45 0.98 0.45 memavail_kB=1829152 disk_free_MB=7594
+[2026-12-04T15:12:51Z] SNAP session5 temp=48.8'C throttled=0x0 frequency(0)=2400037120 gov=performance min=2400000 max=2400000 load=1.37 1.00 0.53 memavail_kB=1817184 disk_free_MB=7594
+[2026-12-04T15:14:55Z] SNAP session6 temp=50.5'C throttled=0x0 frequency(0)=2400033792 gov=performance min=2400000 max=2400000 load=1.76 1.21 0.66 memavail_kB=1827952 disk_free_MB=7594
+[2026-12-04T15:17:23Z] SNAP session7 temp=51.6'C throttled=0x0 frequency(0)=2400027136 gov=performance min=2400000 max=2400000 load=1.59 1.20 0.73 memavail_kB=1817888 disk_free_MB=7594
+[2026-12-04T15:19:27Z] SNAP session8 temp=51.6'C throttled=0x0 frequency(0)=2400023808 gov=performance min=2400000 max=2400000 load=2.00 1.42 0.87 memavail_kB=1833072 disk_free_MB=7594
+[2026-12-04T15:21:33Z] SNAP end temp=50.5'C throttled=0x0 frequency(0)=2400023808 gov=performance min=1500000 max=2400000 load=1.81 1.54 0.99 memavail_kB=1822160 disk_free_MB=7594

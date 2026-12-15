@@ -1,0 +1,150 @@
+Job 76_P15_duty_governor: summary computed on the Pi by duty_summary.py
+Status: COMPLETE; duty cells 228, idle windows 9, sat cells 24, records with error 0
+Session minutes: 145.8
+Inputs (sha256/16): E_threads 07fb40b7b05e0573, E_threads3 3fe89c167fb5199a, E_idlegov 58cb9b1b9cf80eec, E_duty3 561e5c9ee71add30
+Main-sweep 2400 MHz terms (median of E_threads + E_threads3):
+  ResNet-18  t1 130.55 ms  t4 51.19 ms  P1 3.583 W  P4 6.867 W  S4 2.550
+  ResNet-50  t1 290.76 ms  t4 129.69 ms  P1 3.605 W  P4 6.407 W  S4 2.242
+  GoogLeNet  t1 139.50 ms  t4 53.13 ms  P1 3.307 W  P4 6.812 W  S4 2.626
+  SqueezeNet t1 29.23 ms  t4 13.32 ms  P1 3.596 W  P4 6.339 W  S4 2.195
+Governor floor as published (median of E_idlegov ondemand + schedutil): 1.742 W (paper 1.74)
+
+1. SELF-CHECK: paper Table tab:duty recomputed from E_duty3.jsonl with this script's formula
+  kept n, med err %, max err %, null med %: got (10, 2.3, 12.9, 8.6), paper (10, 2.3, 12.9, 8.6) -> MATCH
+  all  n, med err %, max err %, null med %: got (12, 4.8, 36.8, 11.3), paper (12, 4.8, 36.8, 11.3) -> MATCH
+  excluded by the paper's rule: ['squeezenet1.1-7@0.3', 'squeezenet1.1-7@0.6']; duty3 in-session floor 1.90 W
+
+2. IN-SESSION IDLE FLOORS (30 s, jittered sampler, stage_duty3 idle protocol)
+  pinned    n=3 median 1.705 W range 1.661 to 1.796; clock time at 1500 MHz (median) 0.000
+  ondemand  n=3 median 1.449 W range 1.393 to 1.461; clock time at 1500 MHz (median) 0.983
+  schedutil n=3 median 1.450 W range 1.431 to 1.460; clock time at 1500 MHz (median) 0.892
+  paper: pinned-2400 duty3 floor 1.90 W, main pinned floor 2.00 W, governor floor 1.74 W
+
+3. PER-CELL RATIOS, 4 threads / 1 thread energy per inference (median over reps)
+   pred = primary prediction: pinned arm uses the in-session pinned floor (the paper's T3
+   method); governor arms use regime 2 as published (floor 1.74 W). err = meas/pred - 1.
+   alt = secondary prediction: pinned arm single-session (in-session floor and in-session
+   saturated terms); governor arms with that governor's in-session floor.
+   closer = repetitions where the model is closer than the null (ratio 1), of n.
+  arm pinned, sampler jitter
+    net          d1    T ms     n1     n4    meas       rep range    pred    err%     alt    alt% closer
+    ResNet-18   0.9   145.5    207    207   1.085   1.064-1.093     1.039     4.5   1.083     0.2   3/3 
+    ResNet-18   0.6   218.3    138    138   1.060   1.054-1.117     1.031     2.8   1.066    -0.5   3/3 
+    ResNet-18   0.3   436.6     69     69   1.027   1.005-1.030     1.019     0.8   1.040    -1.2   2/3 
+    ResNet-50   0.9   323.6     93     93   1.109   1.103-1.155     1.052     5.4   1.089     1.9   3/3 
+    ResNet-50   0.6   485.4     62     62   1.057   1.033-1.093     1.042     1.5   1.070    -1.2   3/3 
+    ResNet-50   0.3   970.8     31     31   1.076   1.069-1.120     1.026     4.9   1.043     3.2   3/3 
+    GoogLeNet   0.9   155.7    193    193   1.094   1.065-1.128     1.098    -0.3   1.094     0.1   3/3 
+    GoogLeNet   0.6   233.5    129    129   1.071   1.053-1.104     1.077    -0.5   1.073    -0.1   3/3 
+    GoogLeNet   0.3   467.0     65     65   1.046   1.032-1.061     1.047    -0.1   1.044     0.2   3/3 
+    SqueezeNet  0.9    32.6    920    920   1.219   1.211-1.235     1.058    15.2   1.152     5.9   3/3 
+    SqueezeNet  0.6    48.9    614    614   1.223   1.210-1.227     1.047    16.9   1.119     9.3   3/3 
+    SqueezeNet  0.3    97.8    307    307   1.099   1.072-1.177     1.029     6.8   1.072     2.6   3/3 
+  arm ondemand, sampler jitter
+    net          d1    T ms     n1     n4    meas       rep range    pred    err%     alt    alt% closer
+    ResNet-18   0.9   145.5    207    207   1.066   1.048-1.074     1.045     2.1   0.997     6.9   3/3 
+    ResNet-18   0.6   218.3    138    138   1.004   0.980-1.043     1.035    -3.0   0.998     0.6   1/3 
+    ResNet-18   0.3   436.6     69     69   1.008   0.969-1.053     1.022    -1.3   0.999     1.0   2/3 
+    ResNet-50   0.9   323.6     93     93   1.067   1.065-1.093     1.057     0.9   1.015     5.1   3/3 
+    ResNet-50   0.6   485.4     62     62   1.044   1.020-1.059     1.046    -0.2   1.012     3.1   2/3 
+    ResNet-50   0.3   970.8     31     31   1.031   1.026-1.058     1.028     0.2   1.008     2.3   3/3 
+    GoogLeNet   0.9   155.7    193    193   1.059   1.033-1.080     1.104    -4.1   1.053     0.6   2/3 
+    GoogLeNet   0.6   233.5    129    129   1.038   1.037-1.064     1.082    -4.0   1.043    -0.4   2/3 
+    GoogLeNet   0.3   467.0     65     65   1.018   0.994-1.042     1.050    -3.0   1.028    -0.9   1/3 
+    SqueezeNet  0.9    32.6    920    920   1.157   1.154-1.171     1.063     8.8   1.022    13.2   3/3 
+    SqueezeNet  0.6    48.9    614    614   1.128   1.082-1.196     1.051     7.4   1.018    10.8   3/3 
+    SqueezeNet  0.3    97.8    307    307   1.064   1.049-1.064     1.031     3.2   1.012     5.2   3/3 
+  arm schedutil, sampler jitter
+    net          d1    T ms     n1     n4    meas       rep range    pred    err%     alt    alt% closer
+    ResNet-18   0.9   145.5    207    207   1.056   1.042-1.079     1.045     1.1   0.998     5.8   3/3 
+    ResNet-18   0.6   218.3    138    138   1.060   1.036-1.070     1.035     2.4   0.998     6.2   3/3 
+    ResNet-18   0.3   436.6     69     69   0.996   0.987-1.014     1.022    -2.6   0.999    -0.3   1/3 
+    ResNet-50   0.9   323.6     93     93   1.091   1.067-1.112     1.057     3.2   1.015     7.5   3/3 
+    ResNet-50   0.6   485.4     62     62   1.067   1.050-1.075     1.046     2.1   1.012     5.4   3/3 
+    ResNet-50   0.3   970.8     31     31   1.043   1.034-1.067     1.028     1.4   1.008     3.5   3/3 
+    GoogLeNet   0.9   155.7    193    193   1.069   1.028-1.081     1.104    -3.2   1.053     1.5   2/3 
+    GoogLeNet   0.6   233.5    129    129   1.011   0.976-1.034     1.082    -6.5   1.043    -3.1   0/3 
+    GoogLeNet   0.3   467.0     65     65   1.019   0.986-1.027     1.050    -2.9   1.028    -0.8   1/3 
+    SqueezeNet  0.9    32.6    920    920   1.246   1.237-1.292     1.063    17.1   1.022    21.9   3/3 
+    SqueezeNet  0.6    48.9    614    614   1.250   1.199-1.292     1.051    19.0   1.018    22.8   3/3 
+    SqueezeNet  0.3    97.8    307    307   1.202   1.182-1.215     1.031    16.5   1.012    18.8   3/3 
+  arm pinned, sampler fixed
+    net          d1    T ms     n1     n4    meas       rep range    pred    err%     alt    alt% closer
+    SqueezeNet  0.6    48.9    614    614   0.657   0.654-0.657     1.047   -37.3   1.119   -41.3   0/3 
+    SqueezeNet  0.3    97.8    307    307   0.760   0.748-0.770     1.029   -26.2   1.072   -29.1   0/3 
+
+4. AGGREGATES (Table tab:duty format; absolute errors)
+  pinned, all 12           n=12 med err   3.6%  max err  16.9%  null med   8.1%  ratio<1: 0  alt med err 1.2%  median rep range 0.051
+  pinned, paper's 10 kept  n=10 med err   2.1%  max err  15.2%  null med   7.4%  ratio<1: 0  alt med err 0.9%  median rep range 0.051
+  ondemand, all 12         n=12 med err   3.0%  max err   8.8%  null med   5.2%  ratio<1: 0  alt med err 2.7%  median rep range 0.035
+  schedutil, all 12        n=12 med err   3.1%  max err  19.0%  null med   6.4%  ratio<1: 1  alt med err 5.6%  median rep range 0.039
+
+5. REGIME 2 UNDER THE GOVERNOR (pre-registered rules, README.txt PRE-REGISTERED ANALYSIS item 3)
+  ondemand:
+    (a) level: median |err| 3.0% vs null 5.2% -> REGIME 2 PREDICTS THE GOVERNED DUTY CYCLE
+    (a') bias: measured above prediction in 6 of 12 cells; median signed err +0.0%
+    (b) governor minus pinned, same session: measured shift median -0.0350 (negative in 12 of 12), predicted 0.0043 -> BENEFIT REALISED
+    (c) saving: regime 2 predicts ratio < 1 in 0 of 12 cells; measured < 1 in 0
+    (d) implied remainder power fitted to the measured ratios (diagnostic; absorbs burst-side changes): median 1.754 W vs 1.74 W used
+  schedutil:
+    (a) level: median |err| 3.1% vs null 6.4% -> REGIME 2 PREDICTS THE GOVERNED DUTY CYCLE
+    (a') bias: measured above prediction in 8 of 12 cells; median signed err +1.7%
+    (b) governor minus pinned, same session: measured shift median -0.0221 (negative in 7 of 12), predicted 0.0043 -> PARTIAL: direction holds, size below half the prediction
+    (c) saving: regime 2 predicts ratio < 1 in 0 of 12 cells; measured < 1 in 1
+    (d) implied remainder power fitted to the measured ratios (diagnostic; absorbs burst-side changes): median 1.945 W vs 1.74 W used
+
+6. FORMERLY ALIASED CELLS (SqueezeNet, one-thread duty 0.6 and 0.3), pinned 2400
+   ordinary = no repetition below the in-session pinned floor at either thread count AND
+   |err| <= 12.9% (the paper's largest error over its ten kept cells).
+  SqueezeNet d1=0.6 sampler=jitter: meas 1.223 (reps 1.222, 1.227, 1.210) pred 1.047 err 16.9% below-floor reps 0 -> NOT ORDINARY
+      1T r1 P=2.605 T/si=1.030 cv=0.27; 1T r2 P=2.595 T/si=1.026 cv=0.28; 1T r3 P=2.740 T/si=1.049 cv=0.27; 4T r1 P=3.185 T/si=1.021 cv=0.28; 4T r2 P=3.186 T/si=0.998 cv=0.28; 4T r3 P=3.315 T/si=1.008 cv=0.28
+  SqueezeNet d1=0.6 sampler=fixed: meas 0.657 (reps 0.657, 0.655, 0.654) pred 1.047 err -37.3% below-floor reps 0 -> aliasing not reproduced this time
+      1T r1 P=2.651 T/si=1.051 cv=0.01; 1T r2 P=2.654 T/si=1.051 cv=0.01; 1T r3 P=2.670 T/si=1.051 cv=0.01; 4T r1 P=1.742 T/si=1.000 cv=0.03; 4T r2 P=1.739 T/si=1.000 cv=0.03; 4T r3 P=1.746 T/si=1.000 cv=0.03
+  SqueezeNet d1=0.6 under ondemand: meas 1.128 pred 1.051 err 7.4%
+  SqueezeNet d1=0.6 under schedutil: meas 1.250 pred 1.051 err 19.0%
+  SqueezeNet d1=0.3 sampler=jitter: meas 1.099 (reps 1.075, 1.177, 1.072) pred 1.029 err 6.8% below-floor reps 0 -> ORDINARY
+      1T r1 P=2.231 T/si=2.079 cv=0.28; 1T r2 P=2.128 T/si=2.140 cv=0.29; 1T r3 P=2.185 T/si=2.096 cv=0.29; 4T r1 P=2.400 T/si=2.074 cv=0.29; 4T r2 P=2.510 T/si=2.016 cv=0.28; 4T r3 P=2.340 T/si=2.025 cv=0.29
+  SqueezeNet d1=0.3 sampler=fixed: meas 0.760 (reps 0.761, 0.770, 0.748) pred 1.029 err -26.2% below-floor reps 2 -> aliasing reproduced
+      1T r1 P=2.228 T/si=2.107 cv=0.01; 1T r2 P=2.239 T/si=2.108 cv=0.01; 1T r3 P=2.271 T/si=2.107 cv=0.01; 4T r1 P=1.695 T/si=2.000 cv=0.05; 4T r2 P=1.722 T/si=2.000 cv=0.05; 4T r3 P=1.700 T/si=2.000 cv=0.05
+  SqueezeNet d1=0.3 under ondemand: meas 1.064 pred 1.031 err 3.2%
+  SqueezeNet d1=0.3 under schedutil: meas 1.202 pred 1.031 err 16.5%
+  paper (excluded): 0.674 and 0.790
+
+7. CONFOUNDS PER ARM (duty cells, jittered sampler)
+  get_throttled values seen (pre/post every cell and idle window): ['throttled=0x0']
+  pinned    1T: cells 36; busy med cpu0-3 0.01/0.01/0.01/0.01; loadavg1 max 2.48; burst start <2400 MHz med 0.000; time at 1500 MHz med 0.000, at 2400 med 1.000; transitions/window med 0; overruns 0; temp max 49.6 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 2400017408, 2400020480, 2400023808, 2400027136, 2400030464, 2400033792 ...
+  pinned    4T: cells 36; busy med cpu0-3 0.27/0.27/0.27/0.27; loadavg1 max 2.70; burst start <2400 MHz med 0.000; time at 1500 MHz med 0.000, at 2400 med 1.000; transitions/window med 0; overruns 0; temp max 51.8 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 2400017408, 2400020480, 2400023808, 2400027136, 2400030464, 2400033792 ...
+  ondemand  1T: cells 36; busy med cpu0-3 0.09/0.13/0.08/0.09; loadavg1 max 2.47; burst start <2400 MHz med 1.000; time at 1500 MHz med 0.304, at 2400 med 0.585; transitions/window med 508; overruns 181; temp max 49.6 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 1500009472, 1500012800, 1500016128, 1500019456, 1500022656, 1600013696 ...
+  ondemand  4T: cells 36; busy med cpu0-3 0.29/0.28/0.29/0.29; loadavg1 max 3.21; burst start <2400 MHz med 1.000; time at 1500 MHz med 0.562, at 2400 med 0.263; transitions/window med 612; overruns 0; temp max 51.2 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 1500009472, 1500012800, 1500016128, 1500019456, 1500022656, 1600010368 ...
+  schedutil 1T: cells 36; busy med cpu0-3 0.01/0.01/0.01/0.01; loadavg1 max 2.19; burst start <2400 MHz med 1.000; time at 1500 MHz med 0.173, at 2400 med 0.662; transitions/window med 531; overruns 0; temp max 49.0 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 1500012800, 1500016128, 1500019456, 1500022656, 1600013696, 1600017024 ...
+  schedutil 4T: cells 36; busy med cpu0-3 0.28/0.29/0.29/0.29; loadavg1 max 2.77; burst start <2400 MHz med 1.000; time at 1500 MHz med 0.347, at 2400 med 0.103; transitions/window med 1742; overruns 0; temp max 50.7 C
+      vcgencmd measure_clock arm values seen pre/post (Hz): 1500009472, 1500012800, 1500016128, 1500019456, 1500022656, 1500025984 ...
+  burst latency, governor / pinned (same session, median over duties and reps):
+    ResNet-18  1T pinned 130.9 ms; ondemand 1.045; schedutil 1.014
+    ResNet-18  4T pinned 51.0 ms; ondemand 1.085; schedutil 1.105
+    ResNet-50  1T pinned 292.4 ms; ondemand 1.022; schedutil 1.007
+    ResNet-50  4T pinned 130.1 ms; ondemand 1.033; schedutil 1.017
+    GoogLeNet  1T pinned 140.0 ms; ondemand 1.041; schedutil 1.014
+    GoogLeNet  4T pinned 53.7 ms; ondemand 1.072; schedutil 1.089
+    SqueezeNet 1T pinned 29.3 ms; ondemand 1.125; schedutil 1.125
+    SqueezeNet 4T pinned 13.3 ms; ondemand 1.208; schedutil 1.231
+  pinned cells whose 4T burst is shorter than the mean sampling interval: 3 of 12 (SqueezeNet@0.9, SqueezeNet@0.6, SqueezeNet@0.3)
+
+8. PINNED ARM (jittered sampler, this session) vs THE PAPER'S E_duty3 MEASURED RATIOS
+  ResNet-18  d1=0.9 this 1.085 paper 1.143 diff -0.058
+  ResNet-18  d1=0.6 this 1.060 paper 1.057 diff +0.003
+  ResNet-18  d1=0.3 this 1.027 paper 1.039 diff -0.011
+  ResNet-50  d1=0.9 this 1.109 paper 1.123 diff -0.013
+  ResNet-50  d1=0.6 this 1.057 paper 1.055 diff +0.002
+  ResNet-50  d1=0.3 this 1.076 paper 1.046 diff +0.030
+  GoogLeNet  d1=0.9 this 1.094 paper 1.068 diff +0.027
+  GoogLeNet  d1=0.6 this 1.071 paper 1.104 diff -0.033
+  GoogLeNet  d1=0.3 this 1.046 paper 1.158 diff -0.113
+  SqueezeNet d1=0.9 this 1.219 paper 1.226 diff -0.007
+  SqueezeNet d1=0.6 this 1.223 paper 0.674 diff +0.549  (paper: aliased, excluded)
+  SqueezeNet d1=0.3 this 1.099 paper 0.790 diff +0.309  (paper: aliased, excluded)

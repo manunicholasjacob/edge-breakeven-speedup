@@ -1,0 +1,225 @@
+[2026-12-03T19:41:47Z] SNAP start temp=47.2'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=0.34 1.41 1.66 memavail_kB=1810144 disk_free_MB=1299
+[2026-12-03T19:41:48Z] pinned: gov=performance min=2400000 max=2400000 cur=2400000
+[2026-12-03T19:41:48Z] slowmode start
+[0;93m2026-12-03 19:41:49.046194920 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 1, "lat_median_ms": 13.16615694668144, "P_mean_W": 5.842922132309076}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 1, "lat_median_ms": 12.783933023456484}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 1, "lat_median_ms": 6.807135010603815, "P_mean_W": 5.858817133258593}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 1, "lat_median_ms": 6.73098600236699}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 1, "lat_median_ms": 16.914392006583512}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 1, "lat_median_ms": 17.28917204309255, "P_mean_W": 5.757723854136788}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 1, "lat_median_ms": 58.705446019303054, "P_mean_W": 5.944090219171105}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 1, "lat_median_ms": 57.45110899442807}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 1, "lat_median_ms": 67.51238502329215}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 1, "lat_median_ms": 68.80353897577152, "P_mean_W": 5.627687648267309}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 1, "lat_median_ms": 53.90782002359629, "P_mean_W": 6.138738022338261}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 1, "lat_median_ms": 52.955132036004215}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 1, "lat_median_ms": 136.35053898906335, "P_mean_W": 5.727061173330502}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 1, "lat_median_ms": 132.75063800392672}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 1, "lat_median_ms": 130.42524200864136, "P_mean_W": 5.7711329623020005}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 1, "lat_median_ms": 128.14199400600046}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 1, "lat_median_ms": 1.4869130100123584, "P_mean_W": 4.951422644070364}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 1, "lat_median_ms": 1.4870049781166017}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 1, "lat_median_ms": 13.262103020679206, "P_mean_W": 6.407532123351969}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 1, "lat_median_ms": 13.005064975004643}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 1, "lat_median_ms": 6.697543023619801, "P_mean_W": 6.350850634242847}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 1, "lat_median_ms": 6.664505985099822}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 1, "lat_median_ms": 17.300191975664347, "P_mean_W": 6.2466200533498055}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 1, "lat_median_ms": 16.835634014569223}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 1, "lat_median_ms": 51.63653800264001}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 1, "lat_median_ms": 52.935895044356585, "P_mean_W": 6.7484057309741745}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 1, "lat_median_ms": 59.7131050308235}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 1, "lat_median_ms": 61.81783496867865, "P_mean_W": 6.477126281588001}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 1, "lat_median_ms": 49.805162998382}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 1, "lat_median_ms": 50.90964800911024, "P_mean_W": 6.475104279470126}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 1, "lat_median_ms": 127.06459197215736}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 1, "lat_median_ms": 129.3681929819286, "P_mean_W": 6.517574310527569}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 1, "lat_median_ms": 127.14022200088948, "P_mean_W": 6.074634022913532}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 1, "lat_median_ms": 123.93645202973858}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 1, "lat_median_ms": 1.446041977033019, "P_mean_W": 6.184617072047033}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 1, "lat_median_ms": 1.436171995010227}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 2, "lat_median_ms": 12.90063903434202}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 2, "lat_median_ms": 13.110695988871157, "P_mean_W": 5.554091552323486}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 2, "lat_median_ms": 6.805785000324249, "P_mean_W": 6.049170160893711}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 2, "lat_median_ms": 6.790266023017466}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 2, "lat_median_ms": 16.93356200121343}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 2, "lat_median_ms": 17.30502600548789, "P_mean_W": 5.65624511253832}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 2, "lat_median_ms": 57.53182200714946}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 2, "lat_median_ms": 58.866402017883956, "P_mean_W": 5.653630921321941}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 2, "lat_median_ms": 68.94260499393567, "P_mean_W": 5.78346921012405}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 2, "lat_median_ms": 67.72810098482296}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 2, "lat_median_ms": 53.962421021424234, "P_mean_W": 6.224342228431998}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 2, "lat_median_ms": 53.2302709762007}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 2, "lat_median_ms": 135.078071965836}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 2, "lat_median_ms": 136.86696795048192, "P_mean_W": 6.026837468470034}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 2, "lat_median_ms": 128.30630695680156}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 2, "lat_median_ms": 131.87448697863147, "P_mean_W": 5.8791968192999065}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 2, "lat_median_ms": 1.476228004321456}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 2, "lat_median_ms": 1.4824869576841593, "P_mean_W": 5.19949060402334}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 2, "lat_median_ms": 13.131345040164888, "P_mean_W": 6.37230683477279}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 2, "lat_median_ms": 12.832231994252652}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 2, "lat_median_ms": 6.685717962682247}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 2, "lat_median_ms": 6.8828859948553145, "P_mean_W": 6.653274491107459}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 2, "lat_median_ms": 17.30846503050998, "P_mean_W": 6.453402351596082}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 2, "lat_median_ms": 16.98066998505965}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 2, "lat_median_ms": 53.108978958334774, "P_mean_W": 6.571914258848018}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 2, "lat_median_ms": 52.14723799144849}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 2, "lat_median_ms": 60.44135201955214}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 2, "lat_median_ms": 62.07295099738985, "P_mean_W": 6.487617591304359}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 2, "lat_median_ms": 50.7276650168933, "P_mean_W": 6.6699379241493135}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 2, "lat_median_ms": 49.17986603686586}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 2, "lat_median_ms": 128.62790701910853, "P_mean_W": 6.456361291272902}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 2, "lat_median_ms": 126.83477700920776}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 2, "lat_median_ms": 123.35929000983015}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 2, "lat_median_ms": 127.96239799354225, "P_mean_W": 6.217962364772789}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 2, "lat_median_ms": 1.440282037947327}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 2, "lat_median_ms": 1.4541519922204316, "P_mean_W": 6.259118396536791}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 3, "lat_median_ms": 13.0571469780989, "P_mean_W": 5.936165924161224}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 3, "lat_median_ms": 12.810536019969732}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 3, "lat_median_ms": 6.742222991306335}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 3, "lat_median_ms": 6.811222992837429, "P_mean_W": 5.943287204377773}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 3, "lat_median_ms": 17.320364015176892, "P_mean_W": 5.636252385310807}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 3, "lat_median_ms": 17.13375299004838}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 3, "lat_median_ms": 57.46801901841536}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 3, "lat_median_ms": 58.70170897105709, "P_mean_W": 5.863232454571103}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 3, "lat_median_ms": 66.87238300219178}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 3, "lat_median_ms": 68.58688895590603, "P_mean_W": 5.57061264387064}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 3, "lat_median_ms": 53.75734600238502, "P_mean_W": 6.323549420903411}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 3, "lat_median_ms": 52.6183620095253}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 3, "lat_median_ms": 136.7401919560507, "P_mean_W": 5.896776936694361}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 3, "lat_median_ms": 133.78509203903377}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 3, "lat_median_ms": 128.49870696663857}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 3, "lat_median_ms": 132.12586799636483, "P_mean_W": 5.671718225667357}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 3, "lat_median_ms": 1.4647640055045485}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 3, "lat_median_ms": 1.487466972321272, "P_mean_W": 5.242306603414528}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 3, "lat_median_ms": 13.013891992159188}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 3, "lat_median_ms": 13.390709005761892, "P_mean_W": 6.042547355423506}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 3, "lat_median_ms": 6.680686958134174}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 3, "lat_median_ms": 6.76740997005254, "P_mean_W": 6.215494475424272}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 3, "lat_median_ms": 16.95701602147892}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 3, "lat_median_ms": 17.348556022625417, "P_mean_W": 6.329867135495171}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 3, "lat_median_ms": 51.64429498836398}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 3, "lat_median_ms": 52.79609502758831, "P_mean_W": 6.434113051850225}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 3, "lat_median_ms": 59.99765597516671}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 3, "lat_median_ms": 61.82401394471526, "P_mean_W": 6.3669398387864575}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 3, "lat_median_ms": 49.855365010444075}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 3, "lat_median_ms": 49.767921038437635, "P_mean_W": 6.861243679386341}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 3, "lat_median_ms": 125.91594801051542}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 3, "lat_median_ms": 129.192830005195, "P_mean_W": 6.804784497164821}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 3, "lat_median_ms": 122.65497603220865}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 3, "lat_median_ms": 128.1625329866074, "P_mean_W": 6.3662353894393435}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 3, "lat_median_ms": 1.4968939940445125, "P_mean_W": 5.980148035579028}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 3, "lat_median_ms": 1.4420789666473866}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 4, "lat_median_ms": 13.066765037365258, "P_mean_W": 5.800386438167106}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 4, "lat_median_ms": 12.803320016246289}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 4, "lat_median_ms": 6.784633966162801, "P_mean_W": 5.86042880023525}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 4, "lat_median_ms": 6.763374025467783}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 4, "lat_median_ms": 16.98364899493754}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 4, "lat_median_ms": 17.414374044165015, "P_mean_W": 5.3982952500224854}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 4, "lat_median_ms": 57.65637900913134}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 4, "lat_median_ms": 58.71156801003963, "P_mean_W": 5.910773992108726}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 4, "lat_median_ms": 67.28458002908155}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 4, "lat_median_ms": 68.67069500731304, "P_mean_W": 5.682904921792023}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 4, "lat_median_ms": 52.93028999585658}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 4, "lat_median_ms": 53.752868028823286, "P_mean_W": 6.218530477657914}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 4, "lat_median_ms": 134.60360700264573}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 4, "lat_median_ms": 136.46378001431003, "P_mean_W": 5.88033927607784}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 4, "lat_median_ms": 131.4788570161909, "P_mean_W": 5.598799785539852}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 4, "lat_median_ms": 128.17954999627545}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 4, "lat_median_ms": 1.4628380304202437}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 4, "lat_median_ms": 1.486282970290631, "P_mean_W": 5.259151822607624}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 4, "lat_median_ms": 12.957230035681278}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 4, "lat_median_ms": 13.31636100076139, "P_mean_W": 6.383481127970677}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 4, "lat_median_ms": 6.689060013741255, "P_mean_W": 6.406967056640387}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 4, "lat_median_ms": 6.590152042917907}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 4, "lat_median_ms": 17.381579033099115, "P_mean_W": 6.268239175088455}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 4, "lat_median_ms": 16.746836015954614}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 4, "lat_median_ms": 51.439771021250635}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 4, "lat_median_ms": 53.04557201452553, "P_mean_W": 6.720540645485837}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 4, "lat_median_ms": 61.91282597137615, "P_mean_W": 6.500283745099578}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 4, "lat_median_ms": 60.11919002048671}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 4, "lat_median_ms": 48.149444977752864}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 4, "lat_median_ms": 50.27600796893239, "P_mean_W": 6.936099168703108}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 4, "lat_median_ms": 129.56728495191783, "P_mean_W": 6.684938057023914}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 4, "lat_median_ms": 126.92935002269223}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 4, "lat_median_ms": 123.8186540431343}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 4, "lat_median_ms": 127.78920598793775, "P_mean_W": 6.165603145273139}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 4, "lat_median_ms": 1.442524022422731, "P_mean_W": 5.994910934943916}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 4, "lat_median_ms": 1.4361539506353438}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 5, "lat_median_ms": 20.520367950666696}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 5, "lat_median_ms": 20.742980006616563, "P_mean_W": 4.499361211909239}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 5, "lat_median_ms": 10.172998998314142, "P_mean_W": 4.333193042755477}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 5, "lat_median_ms": 10.142016981262714}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 5, "lat_median_ms": 25.370460003614426, "P_mean_W": 4.533437301270775}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 5, "lat_median_ms": 25.026625022292137}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 5, "lat_median_ms": 93.33290200447664, "P_mean_W": 4.527838093730673}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 5, "lat_median_ms": 92.56141900550574}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 5, "lat_median_ms": 111.76511598750949}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 5, "lat_median_ms": 112.67936002695933, "P_mean_W": 4.175375138851126}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 5, "lat_median_ms": 92.42843702668324}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 5, "lat_median_ms": 93.39753299718723, "P_mean_W": 4.519428129679925}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 5, "lat_median_ms": 214.50638602254912}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 5, "lat_median_ms": 215.74550197692588, "P_mean_W": 4.528129653732251}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 5, "lat_median_ms": 185.00094901537523}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 5, "lat_median_ms": 187.8722370020114, "P_mean_W": 4.5606817191041955}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 5, "lat_median_ms": 1.8202100181952119, "P_mean_W": 4.260265024137273}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 5, "lat_median_ms": 1.7833950114436448}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 5, "lat_median_ms": 13.15117598278448, "P_mean_W": 6.583231956673544}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 5, "lat_median_ms": 12.889730976894498}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 5, "lat_median_ms": 6.690801004879177}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 5, "lat_median_ms": 6.668430985882878, "P_mean_W": 6.315442155328736}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 5, "lat_median_ms": 17.24144903710112, "P_mean_W": 6.490659480411072}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 5, "lat_median_ms": 16.85422594891861}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 5, "lat_median_ms": 51.77592404652387}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 5, "lat_median_ms": 53.138724993914366, "P_mean_W": 6.750594549347797}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 5, "lat_median_ms": 60.00271299853921}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 5, "lat_median_ms": 61.91925599705428, "P_mean_W": 6.359661951428392}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 5, "lat_median_ms": 50.40201201336458, "P_mean_W": 6.918717369801615}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 5, "lat_median_ms": 48.926544026471674}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 5, "lat_median_ms": 130.39920304436237, "P_mean_W": 6.3447400061014605}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 5, "lat_median_ms": 126.33413402363658}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 5, "lat_median_ms": 127.3024519905448, "P_mean_W": 6.21123287693737}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 5, "lat_median_ms": 124.93566604098305}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 5, "lat_median_ms": 1.4874130138196051}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 5, "lat_median_ms": 1.469653972890228, "P_mean_W": 5.923358101814099}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 3, "pass": 6, "lat_median_ms": 12.915175000671297}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 3, "pass": 6, "lat_median_ms": 13.007046014536172, "P_mean_W": 5.924391748592586}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 3, "pass": 6, "lat_median_ms": 6.826468976214528, "P_mean_W": 5.938801425913646}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 3, "pass": 6, "lat_median_ms": 6.772078981157392}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 3, "pass": 6, "lat_median_ms": 17.270395008381456, "P_mean_W": 5.563955140529347}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 3, "pass": 6, "lat_median_ms": 16.919838031753898}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 3, "pass": 6, "lat_median_ms": 57.44021898135543}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 3, "pass": 6, "lat_median_ms": 58.66900103865191, "P_mean_W": 5.759502200656059}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 3, "pass": 6, "lat_median_ms": 68.76519497018307, "P_mean_W": 5.372253506014456}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 3, "pass": 6, "lat_median_ms": 67.67545302864164}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 3, "pass": 6, "lat_median_ms": 53.86899097356945, "P_mean_W": 6.193102375512136}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 3, "pass": 6, "lat_median_ms": 52.69989900989458}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 3, "pass": 6, "lat_median_ms": 134.00413503404707}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 3, "pass": 6, "lat_median_ms": 137.09783100057393, "P_mean_W": 5.85346139190436}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 3, "pass": 6, "lat_median_ms": 130.68229402415454, "P_mean_W": 5.602663535550593}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 3, "pass": 6, "lat_median_ms": 128.1652069883421}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 3, "pass": 6, "lat_median_ms": 1.4790120185352862, "P_mean_W": 5.118720458471608}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 3, "pass": 6, "lat_median_ms": 1.4665309572592378}
+{"stage": "slowmode", "arm": "sampler_on", "model": "squeezenet1.1-7", "threads": 4, "pass": 6, "lat_median_ms": 13.175249972846359, "P_mean_W": 6.130530784848587}
+{"stage": "slowmode", "arm": "sampler_off", "model": "squeezenet1.1-7", "threads": 4, "pass": 6, "lat_median_ms": 12.763838982209563}
+{"stage": "slowmode", "arm": "sampler_off", "model": "shufflenet-v2-10", "threads": 4, "pass": 6, "lat_median_ms": 6.679383979644626}
+{"stage": "slowmode", "arm": "sampler_on", "model": "shufflenet-v2-10", "threads": 4, "pass": 6, "lat_median_ms": 6.778939976356924, "P_mean_W": 6.559800742050958}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mobilenetv2-12", "threads": 4, "pass": 6, "lat_median_ms": 17.266869021113962, "P_mean_W": 6.367311681119398}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mobilenetv2-12", "threads": 4, "pass": 6, "lat_median_ms": 16.84262399794534}
+{"stage": "slowmode", "arm": "sampler_on", "model": "googlenet-12", "threads": 4, "pass": 6, "lat_median_ms": 53.000476968009025, "P_mean_W": 6.790460547963773}
+{"stage": "slowmode", "arm": "sampler_off", "model": "googlenet-12", "threads": 4, "pass": 6, "lat_median_ms": 51.68286996195093}
+{"stage": "slowmode", "arm": "sampler_on", "model": "efficientnet-lite4-11", "threads": 4, "pass": 6, "lat_median_ms": 62.29429302038625, "P_mean_W": 6.303655763549688}
+{"stage": "slowmode", "arm": "sampler_off", "model": "efficientnet-lite4-11", "threads": 4, "pass": 6, "lat_median_ms": 59.92390098981559}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet18-v1-7", "threads": 4, "pass": 6, "lat_median_ms": 51.25159601448104, "P_mean_W": 6.839796786962526}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet18-v1-7", "threads": 4, "pass": 6, "lat_median_ms": 49.52007997781038}
+{"stage": "slowmode", "arm": "sampler_off", "model": "resnet50-v1-7", "threads": 4, "pass": 6, "lat_median_ms": 127.56321299821138}
+{"stage": "slowmode", "arm": "sampler_on", "model": "resnet50-v1-7", "threads": 4, "pass": 6, "lat_median_ms": 129.45429101819173, "P_mean_W": 6.334345021960307}
+{"stage": "slowmode", "arm": "sampler_on", "model": "densenet-12", "threads": 4, "pass": 6, "lat_median_ms": 128.64983303006738, "P_mean_W": 6.277829465805852}
+{"stage": "slowmode", "arm": "sampler_off", "model": "densenet-12", "threads": 4, "pass": 6, "lat_median_ms": 124.02059201849625}
+{"stage": "slowmode", "arm": "sampler_off", "model": "mnv3-cifar", "threads": 4, "pass": 6, "lat_median_ms": 1.439287036191672}
+{"stage": "slowmode", "arm": "sampler_on", "model": "mnv3-cifar", "threads": 4, "pass": 6, "lat_median_ms": 1.449027971830219, "P_mean_W": 6.120037132340789}
+cells=216 errors=0
+[2026-12-03T20:37:45Z] slowmode.py rc=0
+[2026-12-03T20:37:45Z] cleanup (rc=0)
+[2026-12-03T20:37:47Z] SNAP end temp=55.4'C throttled=0x0 frequency(0)=2400027136 gov=performance min=1500000 max=2400000 load=2.49 2.12 1.98 memavail_kB=1782864 disk_free_MB=1297
+[2026-12-03T20:37:47Z] DONE written

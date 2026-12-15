@@ -1,0 +1,123 @@
+{
+ "job": "30_P15_slowmode_nosampler",
+ "start_wall": 1796326912.3739164,
+ "start_utc": "2026-12-03T19:41:52Z",
+ "python": "3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]",
+ "executable": "/usr/bin/python3",
+ "onnxruntime": "1.24.4",
+ "numpy": "1.26.4",
+ "uname": {
+  "system": "Linux",
+  "node": "raspberrypi",
+  "release": "6.12.93+rpt-rpi-2712",
+  "version": "#1 SMP PREEMPT Debian 1:6.12.93-1+rpt1 (2026-06-12)",
+  "machine": "aarch64",
+  "processor": ""
+ },
+ "cpufreq": {
+  "scaling_governor": "performance",
+  "scaling_min_freq": "2400000",
+  "scaling_max_freq": "2400000",
+  "cpuinfo_min_freq": "1500000",
+  "cpuinfo_max_freq": "2400000"
+ },
+ "perf_event_paranoid": "2",
+ "sched_schedstats": "1",
+ "harness_files": {
+  "bench.py": {
+   "path": "/home/manu/p15v2/bench.py",
+   "bytes": 3368,
+   "sha256": "800bceacf30a46c52f1da8658cbc07281940e61d36e70d9a564f7896972566bf"
+  },
+  "pmic.py": {
+   "path": "/home/manu/p15v2/pmic.py",
+   "bytes": 4975,
+   "sha256": "cc6fc78e51bb477dc4a190d1004240149ff8a2d501e4045f1c65e2712cc12b25"
+  },
+  "campaign.py": {
+   "path": "/home/manu/p15v2/campaign.py",
+   "bytes": 29321,
+   "sha256": "b2550aff7971b18210243b416d1b3f72fd99aa33073245ec42765eb316a1d921"
+  },
+  "stages3.py": {
+   "path": "/home/manu/p15v2/stages3.py",
+   "bytes": 7398,
+   "sha256": "283c1b769f1a91acb361eac9f12f9a71f16040ed4ab70f25ef0c26aa6c668a90"
+  },
+  "perf_target3.py": {
+   "path": "/home/manu/p15v2/perf_target3.py",
+   "bytes": 1541,
+   "sha256": "0ce19ebcd323d1b1bfa446a646912877d86c5d37053885a8a1e8169fbf9e3e73"
+  }
+ },
+ "cool_to_c": 52.0,
+ "thermal": {
+  "wall": 1796326912.3811176,
+  "soc_temp_c": 47.4,
+  "vc_temp": "temp=46.6'C",
+  "vc_throttled": "throttled=0x0",
+  "vc_clock_arm": "frequency(0)=2400023808",
+  "scaling_cur_freq": 2400000,
+  "governor": "performance",
+  "fan_rpm": "0",
+  "fan_pwm": "0",
+  "loadavg": "0.39 1.40 1.65 1/216 15272"
+ },
+ "passes": 6,
+ "threads": [
+  3,
+  4
+ ],
+ "arms": [
+  "sampler_on",
+  "sampler_off"
+ ],
+ "seed_rule": "random.Random(3000+pass) shuffles each cell's arm pair",
+ "models": {
+  "squeezenet1.1-7": {
+   "path": "/home/manu/memwall/models/squeezenet1.1-7.onnx",
+   "bytes": 4956208,
+   "sha256": "1eeff551a67ae8d565ca33b572fc4b66e3ef357b0eb2863bb9ff47a918cc4088"
+  },
+  "shufflenet-v2-10": {
+   "path": "/home/manu/memwall/models/shufflenet-v2-10.onnx",
+   "bytes": 9218554,
+   "sha256": "8b85e969a0a5518b554c99548379d1ba54d973733a6a12012138d91852308584"
+  },
+  "mobilenetv2-12": {
+   "path": "/home/manu/p15res/mobilenetv2-12__dynspatial.onnx",
+   "bytes": 13964553,
+   "sha256": "e2a76a06133217a30c9d347c71cef1bb48534877494a01937e6e2fd4e3928dbe"
+  },
+  "googlenet-12": {
+   "path": "/home/manu/p15v2/models/googlenet-12.onnx",
+   "bytes": 28021836,
+   "sha256": "c99c507058eaf41de8723408fdda7db8325cb57f0a89f2ee07a716d6e963e14e"
+  },
+  "efficientnet-lite4-11": {
+   "path": "/home/manu/p15v2/models/efficientnet-lite4-11.onnx",
+   "bytes": 51946641,
+   "sha256": "d111689907c06eea7c82e4833ddef758da6453b9d4cf60b7e99ca05c7cbd9c12"
+  },
+  "resnet18-v1-7": {
+   "path": "/home/manu/coldstart-llm/data/resnet18-v1-7__dynspatial.onnx",
+   "bytes": 46820737,
+   "sha256": "edaacd4e68dc02b2eacef6923538ef8eff82f6e1ad8c5d5c0da6c0295b4e62aa"
+  },
+  "resnet50-v1-7": {
+   "path": "/home/manu/p15res/resnet50-v1-7__dynspatial.onnx",
+   "bytes": 102583340,
+   "sha256": "24fc32bf3c5472e3f1d835977f983e1451525dbde073dc1502b25f0de7d9a6ed"
+  },
+  "densenet-12": {
+   "path": "/home/manu/p15res/densenet-12__dynspatial.onnx",
+   "bytes": 32726879,
+   "sha256": "053ec8a6b720b95a027ea56ff8fe90a7fefae46eb6f11ac32dd9208262adb4ce"
+  },
+  "mnv3-cifar": {
+   "path": "/home/manu/Desktop/Researchpaper8/models/mnv3_c100_final_fp32.onnx",
+   "bytes": 6488360,
+   "sha256": "ddb1d6745fdc2594586647a2b86a2df9285e7710565a5907e8f613618c207dab"
+  }
+ }
+}

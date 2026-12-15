@@ -1,0 +1,5 @@
+Answers TC R2-4a and R3-M6 (resolution changes work, memory and kernels together; operator shape is association, not isolation).
+Measures: five synthetic 8-layer 3x3-conv stacks with identical FLOPs (1.85 GFLOP per inference) from H=W=112, C=32 to H=W=7, C=512, built on the Pi with seeded weights, at 1, 2 and 4 threads, 5 reps, order shuffled per rep (seed 3100+rep), harness cells with PMIC power and in-session idle floor windows, 2400 MHz pinned.
+Expected: about 25 min (75 cells). MAX_MIN 50. Writes results/matchedwork.jsonl, meta.json (built-model sha256/bytes, FLOPs, weight MB), snapshots.txt, summary.txt (S2, S4, total and dynamic ratios per shape). The models_tmp/ folder (about 100 MB) is deleted at exit.
+Feeds: Sec. VI operator-profile and resolution paragraphs (R39) and VOICE_06 item G2 (what the resolution sweep can and cannot separate); Sec. X carried-over controls (R54).
+Caveat: weight bytes per FLOP scale as 1/(H*W) by construction, so this separates spatial extent from FLOPs, not from weight traffic.

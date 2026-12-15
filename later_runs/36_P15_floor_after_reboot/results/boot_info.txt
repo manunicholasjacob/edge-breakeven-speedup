@@ -1,0 +1,5 @@
+boot_time_local=2026-12-04 03:42:19
+boot_time_utc=2026-12-04T03:42:19Z
+boot_id=64e3b1f1-f1d2-41fb-bcb1-d6a77104a3d6
+uptime_s_at_start=392.65
+job_start_utc=2026-12-04T03:48:51Z

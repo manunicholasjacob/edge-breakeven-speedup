@@ -1,0 +1,12 @@
+sessions summarised: 8
+floor pinned 2400 MHz: n=8 min 1.6980 p10 1.7057 median 1.7405 p90 1.7808 max 1.8978 (W)
+floor ondemand: n=8 min 1.4637 p10 1.4774 median 1.4909 p90 1.6199 max 1.6292 (W)
+floor pinned, precondition rest: n=4 min 1.6980 p10 1.6980 median 1.7301 p90 1.8978 max 1.8978 (W)
+floor pinned, precondition load: n=4 min 1.7216 p10 1.7216 median 1.7405 p90 1.7808 max 1.7808 (W)
+resnet18-v1-7 P0*: n=8 min 0.9489 p10 1.0204 median 1.2363 p90 1.4560 max 1.5233 (W)
+resnet18-v1-7 S4: n=8 min 2.5454 p10 2.5473 median 2.5619 p90 2.5999 max 2.6222 (W)
+resnet18-v1-7: P0* below the same session's pinned floor in 8 of 8 sessions
+googlenet-12 P0*: n=8 min 0.8078 p10 0.8482 median 0.9956 p90 1.5469 max 1.5559 (W)
+googlenet-12 S4: n=8 min 2.6161 p10 2.6181 median 2.6355 p90 2.6461 max 2.6561 (W)
+googlenet-12: P0* below the same session's pinned floor in 8 of 8 sessions
+floor windows: 16; throttled flags seen: ['throttled=0x0']

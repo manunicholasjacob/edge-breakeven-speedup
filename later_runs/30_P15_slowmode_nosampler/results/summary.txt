@@ -1,0 +1,51 @@
+records 216, usable 216, errors 0
+
+sampler_on: 9 of 108 repetitions slow (>= 1.20x cell median), in 9 model/thread cells
+  worst ratio 1.733 (resnet18-v1-7 t=3 pass 5)
+  slow repetitions by pass: {5: 9}
+  slow: n=9 busy_cores 1.999 runq_wait_frac 0.0003 nvcs/s 22.7 other_busy 0.007 children_cpu_s 0.110 P_W 4.519
+  fast: n=99 busy_cores 3.942 runq_wait_frac 0.0090 nvcs/s 428.1 other_busy 0.012 children_cpu_s 0.130 P_W 6.185
+
+sampler_off: 9 of 108 repetitions slow (>= 1.20x cell median), in 9 model/thread cells
+  worst ratio 1.746 (resnet18-v1-7 t=3 pass 5)
+  slow repetitions by pass: {5: 9}
+  slow: n=9 busy_cores 2.000 runq_wait_frac 0.0002 nvcs/s 21.0 other_busy 0.002 children_cpu_s 0.000 P_W nan
+  fast: n=99 busy_cores 3.997 runq_wait_frac 0.0004 nvcs/s 48.7 other_busy 0.002 children_cpu_s 0.000 P_W nan
+
+per cell, threads, arm: median latency ms and max ratio
+  densenet-12            t=3 sampler_off n=6 med=128.24 max_ratio=1.443
+  densenet-12            t=3 sampler_on  n=6 med=131.68 max_ratio=1.427
+  densenet-12            t=4 sampler_off n=6 med=123.88 max_ratio=1.009
+  densenet-12            t=4 sampler_on  n=6 med=127.88 max_ratio=1.006
+  efficientnet-lite4-11  t=3 sampler_off n=6 med=67.59 max_ratio=1.653
+  efficientnet-lite4-11  t=3 sampler_on  n=6 med=68.78 max_ratio=1.638
+  efficientnet-lite4-11  t=4 sampler_off n=6 med=60.00 max_ratio=1.007
+  efficientnet-lite4-11  t=4 sampler_on  n=6 med=61.92 max_ratio=1.006
+  googlenet-12           t=3 sampler_off n=6 med=57.50 max_ratio=1.610
+  googlenet-12           t=3 sampler_on  n=6 med=58.71 max_ratio=1.590
+  googlenet-12           t=4 sampler_off n=6 med=51.66 max_ratio=1.009
+  googlenet-12           t=4 sampler_on  n=6 med=53.02 max_ratio=1.002
+  mnv3-cifar             t=3 sampler_off n=6 med=1.47 max_ratio=1.212
+  mnv3-cifar             t=3 sampler_on  n=6 med=1.49 max_ratio=1.224
+  mnv3-cifar             t=4 sampler_off n=6 med=1.44 max_ratio=1.033
+  mnv3-cifar             t=4 sampler_on  n=6 med=1.45 max_ratio=1.031
+  mobilenetv2-12         t=3 sampler_off n=6 med=16.96 max_ratio=1.476
+  mobilenetv2-12         t=3 sampler_on  n=6 med=17.31 max_ratio=1.465
+  mobilenetv2-12         t=4 sampler_off n=6 med=16.85 max_ratio=1.008
+  mobilenetv2-12         t=4 sampler_on  n=6 med=17.30 max_ratio=1.004
+  resnet18-v1-7          t=3 sampler_off n=6 med=52.94 max_ratio=1.746
+  resnet18-v1-7          t=3 sampler_on  n=6 med=53.89 max_ratio=1.733
+  resnet18-v1-7          t=4 sampler_off n=6 med=49.35 max_ratio=1.010
+  resnet18-v1-7          t=4 sampler_on  n=6 med=50.56 max_ratio=1.014
+  resnet50-v1-7          t=3 sampler_off n=6 med=134.30 max_ratio=1.597
+  resnet50-v1-7          t=3 sampler_on  n=6 med=136.80 max_ratio=1.577
+  resnet50-v1-7          t=4 sampler_off n=6 med=126.88 max_ratio=1.005
+  resnet50-v1-7          t=4 sampler_on  n=6 med=129.41 max_ratio=1.008
+  shufflenet-v2-10       t=3 sampler_off n=6 med=6.77 max_ratio=1.499
+  shufflenet-v2-10       t=3 sampler_on  n=6 med=6.81 max_ratio=1.494
+  shufflenet-v2-10       t=4 sampler_off n=6 med=6.68 max_ratio=1.002
+  shufflenet-v2-10       t=4 sampler_on  n=6 med=6.73 max_ratio=1.022
+  squeezenet1.1-7        t=3 sampler_off n=6 med=12.86 max_ratio=1.596
+  squeezenet1.1-7        t=3 sampler_on  n=6 med=13.09 max_ratio=1.585
+  squeezenet1.1-7        t=4 sampler_off n=6 med=12.92 max_ratio=1.007
+  squeezenet1.1-7        t=4 sampler_on  n=6 med=13.22 max_ratio=1.013

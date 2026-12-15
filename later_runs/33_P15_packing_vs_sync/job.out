@@ -1,0 +1,81 @@
+[2026-12-03T22:27:31Z] SNAP start temp=47.7'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=0.20 1.31 1.79 memavail_kB=1848832 disk_free_MB=1297
+[2026-12-03T22:27:32Z] pinned: gov=performance min=2400000 max=2400000 cur=2400000
+[2026-12-03T22:27:32Z] packsync start
+[0;93m2026-12-03 22:27:32.563248972 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "0", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "1", "rep": 1}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "0", "rep": 2}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "1", "rep": 2}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 48, "threads": 4, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 4, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 48, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 4, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 256, "layers": 8, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 8, "threads": 1, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 1, "spin": "0", "rep": 3}
+{"stage": "packsync", "c": 96, "layers": 8, "threads": 4, "spin": "1", "rep": 3}
+{"stage": "packsync", "c": 32, "layers": 48, "threads": 4, "spin": "1", "rep": 3}
+cells=72 errors=0
+[2026-12-03T22:30:13Z] packsync.py rc=0
+[2026-12-03T22:30:13Z] cleanup (rc=0)
+[2026-12-03T22:30:15Z] SNAP end temp=51.0'C throttled=0x0 frequency(0)=2400030464 gov=performance min=1500000 max=2400000 load=1.31 1.38 1.74 memavail_kB=1792752 disk_free_MB=1297
+[2026-12-03T22:30:15Z] DONE written

@@ -1,0 +1,158 @@
+{
+ "job": "33_P15_packing_vs_sync",
+ "start_wall": 1796336852.8053632,
+ "start_utc": "2026-12-03T22:27:32Z",
+ "python": "3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]",
+ "executable": "/usr/bin/python3",
+ "onnxruntime": "1.24.4",
+ "numpy": "1.26.4",
+ "uname": {
+  "system": "Linux",
+  "node": "raspberrypi",
+  "release": "6.12.93+rpt-rpi-2712",
+  "version": "#1 SMP PREEMPT Debian 1:6.12.93-1+rpt1 (2026-06-12)",
+  "machine": "aarch64",
+  "processor": ""
+ },
+ "cpufreq": {
+  "scaling_governor": "performance",
+  "scaling_min_freq": "2400000",
+  "scaling_max_freq": "2400000",
+  "cpuinfo_min_freq": "1500000",
+  "cpuinfo_max_freq": "2400000"
+ },
+ "perf_event_paranoid": "-1",
+ "sched_schedstats": "0",
+ "harness_files": {
+  "bench.py": {
+   "path": "/home/manu/p15v2/bench.py",
+   "bytes": 3368,
+   "sha256": "800bceacf30a46c52f1da8658cbc07281940e61d36e70d9a564f7896972566bf"
+  },
+  "pmic.py": {
+   "path": "/home/manu/p15v2/pmic.py",
+   "bytes": 4975,
+   "sha256": "cc6fc78e51bb477dc4a190d1004240149ff8a2d501e4045f1c65e2712cc12b25"
+  },
+  "campaign.py": {
+   "path": "/home/manu/p15v2/campaign.py",
+   "bytes": 29321,
+   "sha256": "b2550aff7971b18210243b416d1b3f72fd99aa33073245ec42765eb316a1d921"
+  },
+  "stages3.py": {
+   "path": "/home/manu/p15v2/stages3.py",
+   "bytes": 7398,
+   "sha256": "283c1b769f1a91acb361eac9f12f9a71f16040ed4ab70f25ef0c26aa6c668a90"
+  },
+  "perf_target3.py": {
+   "path": "/home/manu/p15v2/perf_target3.py",
+   "bytes": 1541,
+   "sha256": "0ce19ebcd323d1b1bfa446a646912877d86c5d37053885a8a1e8169fbf9e3e73"
+  }
+ },
+ "cool_to_c": 52.0,
+ "thermal": {
+  "wall": 1796336852.806607,
+  "soc_temp_c": 47.4,
+  "vc_temp": "temp=47.7'C",
+  "vc_throttled": "throttled=0x0",
+  "vc_clock_arm": "frequency(0)=2400020480",
+  "scaling_cur_freq": 2400000,
+  "governor": "performance",
+  "fan_rpm": "0",
+  "fan_pwm": "0",
+  "loadavg": "0.20 1.31 1.79 1/210 112703"
+ },
+ "hw": 28,
+ "channels": [
+  32,
+  96,
+  256
+ ],
+ "layers": [
+  8,
+  48
+ ],
+ "threads": [
+  1,
+  4
+ ],
+ "spins": [
+  "1",
+  "0"
+ ],
+ "reps": 3,
+ "events": [
+  "cycles",
+  "instructions",
+  "stalled-cycles-backend",
+  "l1d_cache_refill",
+  "l2d_cache_refill",
+  "bus_access",
+  "context-switches",
+  "cpu-migrations"
+ ],
+ "weights_seed": 4321,
+ "order_seed_rule": "shuffled per rep with seed 3300+rep",
+ "runner": {
+  "path": "/home/manu/p15v2/perf_target3.py",
+  "bytes": 1541,
+  "sha256": "0ce19ebcd323d1b1bfa446a646912877d86c5d37053885a8a1e8169fbf9e3e73"
+ },
+ "models": {
+  "c32_l8": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c32_l8.onnx",
+   "bytes": 33479,
+   "sha256": "5004196612efd495524664215a2f4756cbcf50a32f183f209ee016c0e9225bfb",
+   "mflop_per_inf": 12.845056,
+   "weight_kb_per_layer": 4.096,
+   "act_kb": 100.352,
+   "n_iter": 400
+  },
+  "c32_l48": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c32_l48.onnx",
+   "bytes": 200708,
+   "sha256": "d5b727ce0e6843ce1f073ea8d314c4a7c150e62040a36c420216c72bd40c0b84",
+   "mflop_per_inf": 77.070336,
+   "weight_kb_per_layer": 4.096,
+   "act_kb": 100.352,
+   "n_iter": 346
+  },
+  "c96_l8": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c96_l8.onnx",
+   "bytes": 295639,
+   "sha256": "d6bb94030fe49773d60ebb0821b7a6880eb07140f7d99ecdd16a8e4ee70510dd",
+   "mflop_per_inf": 115.605504,
+   "weight_kb_per_layer": 36.864,
+   "act_kb": 301.056,
+   "n_iter": 255
+  },
+  "c96_l48": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c96_l48.onnx",
+   "bytes": 1773668,
+   "sha256": "ca1eb0bb8f0158506b79825d423ce890fb735d69676f05d26a10355fe0382d1e",
+   "mflop_per_inf": 693.633024,
+   "weight_kb_per_layer": 36.864,
+   "act_kb": 301.056,
+   "n_iter": 42
+  },
+  "c256_l8": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c256_l8.onnx",
+   "bytes": 2097899,
+   "sha256": "523c59015acdfd95b5b5a6939fd8298f1034e43c8ed410c35aebb00fcbc6f050",
+   "mflop_per_inf": 822.083584,
+   "weight_kb_per_layer": 262.144,
+   "act_kb": 802.816,
+   "n_iter": 36
+  },
+  "c256_l48": {
+   "path": "/home/manu/expq/jobs/33_P15_packing_vs_sync/models_tmp/pw_c256_l48.onnx",
+   "bytes": 12587208,
+   "sha256": "40e92bc54dc6ad446769a2ed637d4f0268676c09f096eef79395aa6bebce36bc",
+   "mflop_per_inf": 4932.501504,
+   "weight_kb_per_layer": 262.144,
+   "act_kb": 802.816,
+   "n_iter": 10
+  }
+ }
+}

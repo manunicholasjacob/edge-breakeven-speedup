@@ -1,0 +1,139 @@
+{
+ "job": "31_P15_matchedwork",
+ "start_wall": 1796333383.6212363,
+ "start_utc": "2026-12-03T21:29:43Z",
+ "python": "3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]",
+ "executable": "/usr/bin/python3",
+ "onnxruntime": "1.24.4",
+ "numpy": "1.26.4",
+ "uname": {
+  "system": "Linux",
+  "node": "raspberrypi",
+  "release": "6.12.93+rpt-rpi-2712",
+  "version": "#1 SMP PREEMPT Debian 1:6.12.93-1+rpt1 (2026-06-12)",
+  "machine": "aarch64",
+  "processor": ""
+ },
+ "cpufreq": {
+  "scaling_governor": "performance",
+  "scaling_min_freq": "2400000",
+  "scaling_max_freq": "2400000",
+  "cpuinfo_min_freq": "1500000",
+  "cpuinfo_max_freq": "2400000"
+ },
+ "perf_event_paranoid": "2",
+ "sched_schedstats": "0",
+ "harness_files": {
+  "bench.py": {
+   "path": "/home/manu/p15v2/bench.py",
+   "bytes": 3368,
+   "sha256": "800bceacf30a46c52f1da8658cbc07281940e61d36e70d9a564f7896972566bf"
+  },
+  "pmic.py": {
+   "path": "/home/manu/p15v2/pmic.py",
+   "bytes": 4975,
+   "sha256": "cc6fc78e51bb477dc4a190d1004240149ff8a2d501e4045f1c65e2712cc12b25"
+  },
+  "campaign.py": {
+   "path": "/home/manu/p15v2/campaign.py",
+   "bytes": 29321,
+   "sha256": "b2550aff7971b18210243b416d1b3f72fd99aa33073245ec42765eb316a1d921"
+  },
+  "stages3.py": {
+   "path": "/home/manu/p15v2/stages3.py",
+   "bytes": 7398,
+   "sha256": "283c1b769f1a91acb361eac9f12f9a71f16040ed4ab70f25ef0c26aa6c668a90"
+  },
+  "perf_target3.py": {
+   "path": "/home/manu/p15v2/perf_target3.py",
+   "bytes": 1541,
+   "sha256": "0ce19ebcd323d1b1bfa446a646912877d86c5d37053885a8a1e8169fbf9e3e73"
+  }
+ },
+ "cool_to_c": 52.0,
+ "thermal": {
+  "wall": 1796333383.6295476,
+  "soc_temp_c": 48.5,
+  "vc_temp": "temp=48.8'C",
+  "vc_throttled": "throttled=0x0",
+  "vc_clock_arm": "frequency(0)=2400020480",
+  "scaling_cur_freq": 2400000,
+  "governor": "performance",
+  "fan_rpm": "2859",
+  "fan_pwm": "75",
+  "loadavg": "0.24 1.23 1.54 1/216 42353"
+ },
+ "shapes": [
+  [
+   112,
+   32
+  ],
+  [
+   56,
+   64
+  ],
+  [
+   28,
+   128
+  ],
+  [
+   14,
+   256
+  ],
+  [
+   7,
+   512
+  ]
+ ],
+ "layers": 8,
+ "threads": [
+  1,
+  2,
+  4
+ ],
+ "reps": 5,
+ "weights_seed": 1234,
+ "order_seed_rule": "shuffled per rep with seed 3100+rep",
+ "models": {
+  "hw112_c32": {
+   "path": "/home/manu/expq/jobs/31_P15_matchedwork/models_tmp/mw_hw112_c32.onnx",
+   "bytes": 295793,
+   "sha256": "85f2bc7284a0bbdc9d592a93faa1901878b2c388e83991e7db5a3e1fce00de38",
+   "gflop_per_inf": 1.849688064,
+   "weight_mb": 0.294912,
+   "act_mb": 1.605632
+  },
+  "hw56_c64": {
+   "path": "/home/manu/expq/jobs/31_P15_matchedwork/models_tmp/mw_hw56_c64.onnx",
+   "bytes": 1180528,
+   "sha256": "8dd4a52ca5e721a7b541ecd43ddc38a6cd0bee68152e43b5ed3bfd4b5114a40d",
+   "gflop_per_inf": 1.849688064,
+   "weight_mb": 1.179648,
+   "act_mb": 0.802816
+  },
+  "hw28_c128": {
+   "path": "/home/manu/expq/jobs/31_P15_matchedwork/models_tmp/mw_hw28_c128.onnx",
+   "bytes": 4719492,
+   "sha256": "a2da548c3ad88c7705e2272f0f6907fca244f68cff452479bed91158bbe513a6",
+   "gflop_per_inf": 1.849688064,
+   "weight_mb": 4.718592,
+   "act_mb": 0.401408
+  },
+  "hw14_c256": {
+   "path": "/home/manu/expq/jobs/31_P15_matchedwork/models_tmp/mw_hw14_c256.onnx",
+   "bytes": 18875284,
+   "sha256": "b3b39a0d9a1893beff6468d75f871007360152a0ed7f3f51b713f988bb66daf3",
+   "gflop_per_inf": 1.849688064,
+   "weight_mb": 18.874368,
+   "act_mb": 0.200704
+  },
+  "hw7_c512": {
+   "path": "/home/manu/expq/jobs/31_P15_matchedwork/models_tmp/mw_hw7_c512.onnx",
+   "bytes": 75498387,
+   "sha256": "e8a4bedba1aa8ecf2d72504c67572b74a4f0f0646704e1c6e02637832bf59343",
+   "gflop_per_inf": 1.849688064,
+   "weight_mb": 75.497472,
+   "act_mb": 0.100352
+  }
+ }
+}

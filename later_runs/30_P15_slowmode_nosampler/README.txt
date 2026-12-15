@@ -1,0 +1,5 @@
+Answers TC R2-3 (unexplained slow mode) and R3-M4 (three-thread CV 21.5%), and the R2-2/R3-M2 worry that the PMIC sampler shares the CPU: does the 3/4-thread slow mode occur with no sampler running?
+Measures: 9 networks x 3 and 4 threads x 6 passes, each cell twice (PMIC sampler on, sampler off; arm order shuffled per pass, seed 3000+pass), 2400 MHz pinned, harness 6 s window; per-thread runqueue wait, involuntary switches, busy cores and other-process CPU read only at window edges, so the sampler-off arm has no sampler at all.
+Expected: about 65 min (216 cells). MAX_MIN 110. Writes results/slowmode.jsonl, meta.json (model sha256/bytes, ORT version), snapshots.txt, summary.txt.
+Feeds: Sec. VI "Slow repetitions" (R34 to R38, the core-sharing reading in R36), the slow-mode rows of Table tab:checks, Sec. III Protocol slow-mode clause (R4), and Sec. VIII sampler placement (R44).
+Caveat: if the mode does not recur in either arm (it did not in the last three runs), the result is a recurrence count with the sampler excluded, not a cause.

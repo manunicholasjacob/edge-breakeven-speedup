@@ -1,0 +1,50 @@
+records 72, usable 72
+events below 99% running (multiplexed): 0
+
+== l2d_cache_refill per inference
+  spin=1 C=32  L=8 N1=4006 N4=1.908e+04 delta=1.507e+04 (+376.3%)  L=48 N1=1.115e+04 N4=1.154e+05 delta=1.043e+05 (+935.6%)  added per layer=2230
+  spin=1 C=96  L=8 N1=1.51e+04 N4=3.749e+04 delta=2.239e+04 (+148.3%)  L=48 N1=4.792e+04 N4=2.193e+05 delta=1.713e+05 (+357.6%)  added per layer=3724
+  spin=1 C=256 L=8 N1=1.302e+05 N4=2.084e+05 delta=7.819e+04 (+60.1%)  L=48 N1=6.66e+05 N4=1.176e+06 delta=5.096e+05 (+76.5%)  added per layer=1.079e+04
+  spin=0 C=32  L=8 N1=4103 N4=2.047e+04 delta=1.637e+04 (+398.9%)  L=48 N1=1.065e+04 N4=1.12e+05 delta=1.013e+05 (+951.3%)  added per layer=2125
+  spin=0 C=96  L=8 N1=1.524e+04 N4=3.27e+04 delta=1.745e+04 (+114.5%)  L=48 N1=4.892e+04 N4=2.256e+05 delta=1.767e+05 (+361.2%)  added per layer=3981
+  spin=0 C=256 L=8 N1=1.362e+05 N4=2.187e+05 delta=8.246e+04 (+60.5%)  L=48 N1=7.124e+05 N4=1.226e+06 delta=5.14e+05 (+72.1%)  added per layer=1.079e+04
+
+== instructions per inference
+  spin=1 C=32  L=8 N1=2.569e+06 N4=5.647e+06 delta=3.079e+06 (+119.8%)  L=48 N1=1.525e+07 N4=3.239e+07 delta=1.713e+07 (+112.3%)  added per layer=3.514e+05
+  spin=1 C=96  L=8 N1=1.932e+07 N4=2.765e+07 delta=8.326e+06 (+43.1%)  L=48 N1=1.158e+08 N4=1.684e+08 delta=5.265e+07 (+45.5%)  added per layer=1.108e+06
+  spin=1 C=256 L=8 N1=1.313e+08 N4=1.64e+08 delta=3.269e+07 (+24.9%)  L=48 N1=7.877e+08 N4=9.65e+08 delta=1.773e+08 (+22.5%)  added per layer=3.616e+06
+  spin=0 C=32  L=8 N1=2.568e+06 N4=3.434e+06 delta=8.656e+05 (+33.7%)  L=48 N1=1.525e+07 N4=2.056e+07 delta=5.301e+06 (+34.8%)  added per layer=1.109e+05
+  spin=0 C=96  L=8 N1=1.932e+07 N4=2.219e+07 delta=2.864e+06 (+14.8%)  L=48 N1=1.158e+08 N4=1.175e+08 delta=1.754e+06 (+1.5%)  added per layer=-2.776e+04
+  spin=0 C=256 L=8 N1=1.313e+08 N4=1.316e+08 delta=3.079e+05 (+0.2%)  L=48 N1=7.877e+08 N4=7.896e+08 delta=1.857e+06 (+0.2%)  added per layer=3.872e+04
+
+== cycles per inference
+  spin=1 C=32  L=8 N1=1.258e+06 N4=2.347e+06 delta=1.089e+06 (+86.6%)  L=48 N1=7.294e+06 N4=1.37e+07 delta=6.405e+06 (+87.8%)  added per layer=1.329e+05
+  spin=1 C=96  L=8 N1=8.633e+06 N4=1.138e+07 delta=2.751e+06 (+31.9%)  L=48 N1=5.174e+07 N4=6.936e+07 delta=1.762e+07 (+34.1%)  added per layer=3.717e+05
+  spin=1 C=256 L=8 N1=6.288e+07 N4=7.483e+07 delta=1.196e+07 (+19.0%)  L=48 N1=3.625e+08 N4=4.294e+08 delta=6.693e+07 (+18.5%)  added per layer=1.374e+06
+  spin=0 C=32  L=8 N1=1.26e+06 N4=1.917e+06 delta=6.563e+05 (+52.1%)  L=48 N1=7.304e+06 N4=1.127e+07 delta=3.966e+06 (+54.3%)  added per layer=8.273e+04
+  spin=0 C=96  L=8 N1=8.704e+06 N4=9.954e+06 delta=1.251e+06 (+14.4%)  L=48 N1=5.174e+07 N4=5.626e+07 delta=4.516e+06 (+8.7%)  added per layer=8.164e+04
+  spin=0 C=256 L=8 N1=6.291e+07 N4=6.65e+07 delta=3.588e+06 (+5.7%)  L=48 N1=3.693e+08 N4=3.775e+08 delta=8.156e+06 (+2.2%)  added per layer=1.142e+05
+
+== stalled-cycles-backend per inference
+  spin=1 C=32  L=8 N1=3.718e+05 N4=6.222e+05 delta=2.504e+05 (+67.3%)  L=48 N1=2.17e+06 N4=3.852e+06 delta=1.682e+06 (+77.5%)  added per layer=3.579e+04
+  spin=1 C=96  L=8 N1=2.916e+06 N4=3.424e+06 delta=5.08e+05 (+17.4%)  L=48 N1=1.781e+07 N4=2.103e+07 delta=3.213e+06 (+18.0%)  added per layer=6.763e+04
+  spin=1 C=256 L=8 N1=2.638e+07 N4=2.927e+07 delta=2.892e+06 (+11.0%)  L=48 N1=1.448e+08 N4=1.619e+08 delta=1.703e+07 (+11.8%)  added per layer=3.534e+05
+  spin=0 C=32  L=8 N1=3.815e+05 N4=6.591e+05 delta=2.777e+05 (+72.8%)  L=48 N1=2.183e+06 N4=4.037e+06 delta=1.854e+06 (+85.0%)  added per layer=3.942e+04
+  spin=0 C=96  L=8 N1=2.992e+06 N4=3.223e+06 delta=2.319e+05 (+7.8%)  L=48 N1=1.79e+07 N4=2.09e+07 delta=3.004e+06 (+16.8%)  added per layer=6.93e+04
+  spin=0 C=256 L=8 N1=2.64e+07 N4=2.93e+07 delta=2.897e+06 (+11.0%)  L=48 N1=1.515e+08 N4=1.552e+08 delta=3.684e+06 (+2.4%)  added per layer=1.966e+04
+
+== bus_access per inference
+  spin=1 C=32  L=8 N1=9.518e+04 N4=2.772e+05 delta=1.82e+05 (+191.2%)  L=48 N1=2.758e+05 N4=1.629e+06 delta=1.353e+06 (+490.7%)  added per layer=2.928e+04
+  spin=1 C=96  L=8 N1=6.854e+05 N4=8.847e+05 delta=1.993e+05 (+29.1%)  L=48 N1=3.354e+06 N4=5.361e+06 delta=2.008e+06 (+59.9%)  added per layer=4.521e+04
+  spin=1 C=256 L=8 N1=5.32e+06 N4=5.681e+06 delta=3.613e+05 (+6.8%)  L=48 N1=3.099e+07 N4=3.354e+07 delta=2.559e+06 (+8.3%)  added per layer=5.493e+04
+  spin=0 C=32  L=8 N1=1.057e+05 N4=2.58e+05 delta=1.523e+05 (+144.0%)  L=48 N1=2.357e+05 N4=1.398e+06 delta=1.162e+06 (+493.0%)  added per layer=2.524e+04
+  spin=0 C=96  L=8 N1=6.677e+05 N4=8.334e+05 delta=1.657e+05 (+24.8%)  L=48 N1=3.341e+06 N4=4.933e+06 delta=1.592e+06 (+47.6%)  added per layer=3.566e+04
+  spin=0 C=256 L=8 N1=5.462e+06 N4=5.616e+06 delta=1.541e+05 (+2.8%)  L=48 N1=3.228e+07 N4=3.335e+07 delta=1.066e+06 (+3.3%)  added per layer=2.281e+04
+
+== context-switches per inference
+  spin=1 C=32  L=8 N1=0.035 N4=-0.025 delta=-0.06 (-171.4%)  L=48 N1=0.02601 N4=0.0578 delta=0.03179 (+122.2%)  added per layer=0.002295
+  spin=1 C=96  L=8 N1=0.1961 N4=0.2314 delta=0.03529 (+18.0%)  L=48 N1=0.1905 N4=0.5714 delta=0.381 (+200.0%)  added per layer=0.008641
+  spin=1 C=256 L=8 N1=-0.4722 N4=-0.3056 delta=0.1667 (-35.3%)  L=48 N1=1.7 N4=1.7 delta=0 (+0.0%)  added per layer=-0.004167
+  spin=0 C=32  L=8 N1=-0.0075 N4=24.02 delta=24.03 (-320366.7%)  L=48 N1=0.1532 N4=144 delta=143.8 (+93879.2%)  added per layer=2.994
+  spin=0 C=96  L=8 N1=0.1569 N4=29.31 delta=29.15 (+18582.5%)  L=48 N1=0.8095 N4=144.1 delta=143.3 (+17700.0%)  added per layer=2.853
+  spin=0 C=256 L=8 N1=0.3333 N4=24.47 delta=24.14 (+7241.7%)  L=48 N1=3.8 N4=145.7 delta=141.9 (+3734.2%)  added per layer=2.944

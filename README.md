@@ -39,21 +39,24 @@ Thirty-four files from a much larger campaign, and the basis of the current manu
 the static floor at every operating point rather than assuming it, which yields *two* break-even
 thresholds rather than one:
 
-- **Charging the floor** (correct only for a device that never idles): break-even is 1.82x, every
+- **Charging the floor** (every watt the board draws counted against the inference): break-even is 1.82x, every
   ImageNet-scale network clears it, saving 12-27% of board energy.
 - **Excluding it** (what a window model requires whenever the device has idle slack): each network's
   bar sits above its own speedup. At four threads **none of the eight clears**, and bootstrap
   intervals over ten repetitions per cell put the *entire* 95% interval above break-even for all
   eight.
 
-The floor at which each network's decision would flip is 0.82-1.46 W, against a measured floor of
-1.88-2.03 W, so the verdict does not depend on knowing the floor precisely.
+In the main campaign the floor at which each network's decision would flip is 0.82-1.46 W, against a
+measured floor of 1.88-2.03 W. A board left on its frequency governor idles lower, at 1.74 W. Against
+that floor every network still uses more energy at four threads in the main sweep, by a smaller
+amount, and in the later spin-wait campaign the comparison for GoogLeNet is unresolved.
 
 **Mechanism.** Instructions retired per inference grow with thread count on a fixed graph.
-Disabling the runtime's spin-waiting thread pool removes 94% of that growth while making inference
-slower: the runtime buys latency with energy. Cache contention is a separable second mechanism that
-survives the switch. Per-operator profiles and an input-resolution sweep locate the available
-parallelism in operator spatial extent rather than model size or total work.
+Disabling the runtime's spin-waiting thread pool removes 94% of that growth in the main campaign
+(88-95% across all nine networks in a later run) and makes four-thread inference slower. Level-2
+refills still rise with spinning off. The available counters do not separate packing-buffer traffic
+from pool synchronisation, so the measurements do not establish a single cause for the energy
+increase.
 
 ## What is in `data/v2/`
 
@@ -69,7 +72,8 @@ the stages whose results were negative or which refuted the hypothesis they were
 | `E_perf`, `E_perf2`, `E_perfN`, `E_perfspin` | Arm PMU counters: whole-process (superseded), startup-subtracted, iteration-count regression, and with the spin-wait disabled |
 | `E_spin`, `E_spinE`, `E_spinidle` | the runtime's spin-wait: latency, energy, and standing cost while idle |
 | `E_ops`, `E_ops3` | per-operator profiles at three input resolutions |
-| `E_gemm`, `E_llm` | a dense BLAS GEMM and llama.cpp decode |
+| `E_gemm` | a dense BLAS GEMM |
+| `E_llm` | llama.cpp decode (not used in the current manuscript) |
 | `E_cotenant`, `E_cotenant2` | co-tenancy, with the second run correcting a window mismatch in the first |
 | `E_sustained`, `E_sustained3`, `E_governor` | five-minute runs and governor interaction |
 | `E_duty`, `E_duty2`, `E_duty3` | duty-cycled deployment; see the note below |
@@ -84,6 +88,35 @@ means the two thread counts do not serve the same number of inferences and their
 ratio is not comparable. It is kept because it was run, and because the design error is instructive.
 `E_duty3` is the corrected version: the period is fixed from the one-thread service time and used
 for both arms.
+
+## Later runs and the July campaign
+
+The current manuscript also uses runs made after `data/v2/` was collected. Each folder under
+`later_runs/` holds the job's README, scripts, console log (`job.out`) and `results/` (raw records,
+`meta.json` with software versions and model hashes, `summary.txt`). Supplement Table S1 names
+these files.
+
+| folder | stage (Table S1 name) |
+|---|---|
+| `later_runs/E3_E4_nov/` | second runtime, PyTorch (`E3_torch_v2`, with `E3_idle_v2`); counters with spin-wait on and off on all nine networks (`E4_perfspin_all`); per-core residency (`E4_residency`) |
+| `later_runs/30_P15_slowmode_nosampler/` | slow mode with the power sampler on and off (`slowmode`) |
+| `later_runs/31_P15_matchedwork/` | matched-work synthetic stacks (`matchedwork`) |
+| `later_runs/32_P15_resolution_rerun/` | resolution rerun (`resolution`); `fig_resolution_rerun.py` draws the resolution figure |
+| `later_runs/33_P15_packing_vs_sync/` | packing against synchronisation (`packsync`) |
+| `later_runs/34_P15_floor_sessions/`, `36_P15_floor_after_reboot/`, `37_P15_floor_after_reboot3/`, `52_P15_floor_day2/`, `53_P15_floor_day3/` | floor sessions over three days and three boots (`floor_sessions`) |
+| `later_runs/35_P15_cotenant_ws/` | co-tenants with a working set (`cotenant_ws`) |
+| `later_runs/76_P15_duty_governor/` | duty cycle under the ondemand and schedutil governors (`duty_gov`; `raw.jsonl.gz` holds the per-sample power and clock records) |
+
+Jobs 36 and 37 rerun job 34's design after a reboot. Job 37's README and `run.sh` were not kept;
+its `meta.json` records the same 16-session plan and harness file hashes as jobs 34 and 36.
+In `later_runs/E3_E4_nov/`, `E3_torch.jsonl`, `E3_idle.jsonl` and `e3_pytorch.py` are a first
+PyTorch run that is void (it did not bound PyTorch to the requested thread count; see the note at
+the top of `E3_E4a_analysis.txt`). They are kept so that `analyze_E3_E4a.py` runs; only its E4a half
+is valid, and `E3_torch_v2` replaces the E3 half. The acquisition scripts there import `e_common.py`,
+which loads the harness modules (`campaign.py`, `bench.py`, `pmic.py`) from `~/p15v2` on the board.
+
+`earlier_campaign/` holds the July 2026 campaign on the same board (supplement Table S2): the three
+CSV files, the harness and `earlier_table.py`, which rebuilds the table.
 
 ## Reproducing
 

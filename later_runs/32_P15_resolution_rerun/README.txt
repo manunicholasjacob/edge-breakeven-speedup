@@ -1,0 +1,5 @@
+Answers TC R3-M6 (resolution sweep taken from an earlier campaign, different harness, non-random order) and supports R2-4a.
+Measures: the same five symbolic-dimension architectures (ResNet-18, SqueezeNet 1.1, MobileNetV2, ResNet-50, DenseNet) at 32, 48, 64, 96, 128, 160 and 224 px, 1 and 4 threads, 3 passes with every pass fully shuffled (seed 3200+pass), revision harness cells (6 s window, PMIC on, cooldown), in-session idle floor windows, 2400 MHz pinned. A model whose spatial dims are fixed is skipped and logged.
+Expected: about 55 min (210 cells). MAX_MIN 90. Writes results/resolution.jsonl, meta.json (model sha256/bytes, input shapes, ORT version), snapshots.txt, summary.txt (S4, total and dynamic ratios per model and resolution).
+Feeds: Fig. resolution and the R39 macros (npResSpeedLow, npResSpeedHigh, npCrossRange), Sec. III Provenance (R7) and Sec. X carried-over controls (R54), VOICE_06 item G2.
+Note: ORT on the Pi is now 1.24.4 (logged in meta.json); the August sweep and the main campaign used an earlier install.

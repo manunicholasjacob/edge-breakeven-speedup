@@ -1,0 +1,7 @@
+records: 75 matchedwork cells usable of 75; idle windows 4
+idle floor P_r median 1.9511 W (min 1.8144, max 2.0224)
+  hw=112  c=32  t1=72.50ms n=5  S2=1.961 Etot2/E1=0.743 Edyn2/E1=1.042  S4=3.066 Etot4/E1=0.682 Edyn4/E1=1.139
+  hw=14  c=256  t1=67.15ms n=5  S2=1.666 Etot2/E1=0.804 Edyn2/E1=1.049  S4=2.311 Etot4/E1=0.798 Edyn4/E1=1.236
+  hw=28  c=128  t1=60.26ms n=5  S2=1.942 Etot2/E1=0.739 Edyn2/E1=1.005  S4=3.563 Etot4/E1=0.644 Edyn4/E1=1.074
+  hw=56  c=64  t1=64.21ms n=5  S2=1.987 Etot2/E1=0.727 Edyn2/E1=1.000  S4=3.378 Etot4/E1=0.649 Edyn4/E1=1.080
+  hw=7  c=512  t1=69.19ms n=5  S2=1.857 Etot2/E1=0.757 Edyn2/E1=0.995  S4=2.224 Etot4/E1=0.811 Edyn4/E1=1.207

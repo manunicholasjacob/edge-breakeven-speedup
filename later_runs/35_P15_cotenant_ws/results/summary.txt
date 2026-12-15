@@ -1,0 +1,9 @@
+idle windows: ['1.889', '2.019']
+infer1_alone         n=4 lat 130.96 ms ips 7.63 P 3.554 W core 2.267 W ddr 0.029 W
+infer1_plus_cpu      n=4 lat 133.55 ms ips 7.48 slowdown +2.0% P 5.695 W core 4.371 W ddr 0.038 W cotenant 180.1 bogo/inst/s (98.9% of alone)
+infer1_plus_matrix   n=4 lat 136.65 ms ips 7.31 slowdown +4.3% P 6.535 W core 5.244 W ddr 0.053 W cotenant 32.6 bogo/inst/s (93.2% of alone)
+infer1_plus_stream   n=4 lat 538.91 ms ips 1.85 slowdown +311.5% P 4.576 W core 2.991 W ddr 0.189 W cotenant 31.5 bogo/inst/s (79.6% of alone)
+cpu3_alone           n=4 P 4.082 W core 2.848 W ddr 0.001 W cotenant 182.2 bogo/inst/s
+matrix3_alone        n=4 P 5.037 W core 3.853 W ddr 0.001 W cotenant 35.0 bogo/inst/s
+stream3_alone        n=4 P 4.056 W core 2.487 W ddr 0.179 W cotenant 39.6 bogo/inst/s
+infer4_alone         n=4 lat 50.57 ms ips 19.74 P 6.855 W core 5.370 W ddr 0.117 W

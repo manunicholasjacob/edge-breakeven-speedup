@@ -1,0 +1,4 @@
+Answers the co-tenancy point (TC R3-M8 "one compute-bound co-tenant", CAL R3 co-tenancy claim): the paper calls its 1.6% slowdown a lower bound because stress-ng --cpu has almost no working set.
+Measures: one-thread ResNet-18 beside three co-tenant instances on the other cores: stress-ng cpu (reference), matrix product 256x256 (beyond L2, together beyond L3) and stream with a 4 MB L3 setting (DRAM bandwidth); plus each co-tenant alone and four-thread inference alone. 12 s windows as in cotenant2, co-tenant now covers the whole window, 4 reps shuffled (seed 3500+rep), PMIC total/core/DDR power, 2400 MHz pinned.
+Expected: about 30 min (32 conditions). MAX_MIN 60. Writes results/cotenant_ws.jsonl, meta.json (model sha256/bytes, stress-ng version), snapshots.txt, summary.txt (slowdown vs alone, co-tenant throughput share, power).
+Feeds: Sec. VIII Co-tenancy paragraph (R48, macro npCotenantInflationPct) and the co-tenancy row of Table tab:checks (main.tex line 1075).

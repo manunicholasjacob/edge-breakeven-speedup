@@ -1,0 +1,286 @@
+{
+ "job": "53_P15_floor_day3",
+ "start_wall": 1796483159.2492201,
+ "start_utc": "2026-12-05T15:05:59Z",
+ "python": "3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]",
+ "executable": "/usr/bin/python3",
+ "onnxruntime": "1.24.4",
+ "numpy": "1.26.4",
+ "uname": {
+  "system": "Linux",
+  "node": "raspberrypi",
+  "release": "6.12.93+rpt-rpi-2712",
+  "version": "#1 SMP PREEMPT Debian 1:6.12.93-1+rpt1 (2026-06-12)",
+  "machine": "aarch64",
+  "processor": ""
+ },
+ "cpufreq": {
+  "scaling_governor": "performance",
+  "scaling_min_freq": "2400000",
+  "scaling_max_freq": "2400000",
+  "cpuinfo_min_freq": "1500000",
+  "cpuinfo_max_freq": "2400000"
+ },
+ "perf_event_paranoid": "2",
+ "sched_schedstats": "0",
+ "harness_files": {
+  "bench.py": {
+   "path": "/home/manu/p15v2/bench.py",
+   "bytes": 3368,
+   "sha256": "800bceacf30a46c52f1da8658cbc07281940e61d36e70d9a564f7896972566bf"
+  },
+  "pmic.py": {
+   "path": "/home/manu/p15v2/pmic.py",
+   "bytes": 4975,
+   "sha256": "cc6fc78e51bb477dc4a190d1004240149ff8a2d501e4045f1c65e2712cc12b25"
+  },
+  "campaign.py": {
+   "path": "/home/manu/p15v2/campaign.py",
+   "bytes": 29321,
+   "sha256": "b2550aff7971b18210243b416d1b3f72fd99aa33073245ec42765eb316a1d921"
+  },
+  "stages3.py": {
+   "path": "/home/manu/p15v2/stages3.py",
+   "bytes": 7398,
+   "sha256": "283c1b769f1a91acb361eac9f12f9a71f16040ed4ab70f25ef0c26aa6c668a90"
+  },
+  "perf_target3.py": {
+   "path": "/home/manu/p15v2/perf_target3.py",
+   "bytes": 1541,
+   "sha256": "0ce19ebcd323d1b1bfa446a646912877d86c5d37053885a8a1e8169fbf9e3e73"
+  }
+ },
+ "cool_to_c": 52.0,
+ "thermal": {
+  "wall": 1796483159.2506192,
+  "soc_temp_c": 47.4,
+  "vc_temp": "temp=47.7'C",
+  "vc_throttled": "throttled=0x0",
+  "vc_clock_arm": "frequency(0)=2400020480",
+  "scaling_cur_freq": 2400000,
+  "governor": "performance",
+  "fan_rpm": "0",
+  "fan_pwm": "0",
+  "loadavg": "0.00 0.00 0.00 1/207 52212"
+ },
+ "sessions": 8,
+ "nets": [
+  "resnet18-v1-7",
+  "googlenet-12"
+ ],
+ "plan_rule": "8 rest / 8 load shuffled with seed 3400; window and cell order seed 3400+k",
+ "models": {
+  "resnet18-v1-7": {
+   "path": "/home/manu/coldstart-llm/data/resnet18-v1-7__dynspatial.onnx",
+   "bytes": 46820737,
+   "sha256": "edaacd4e68dc02b2eacef6923538ef8eff82f6e1ad8c5d5c0da6c0295b4e62aa"
+  },
+  "googlenet-12": {
+   "path": "/home/manu/p15v2/models/googlenet-12.onnx",
+   "bytes": 28021836,
+   "sha256": "c99c507058eaf41de8723408fdda7db8325cb57f0a89f2ee07a716d6e963e14e"
+  }
+ },
+ "plans": {
+  "1": [
+   "rest",
+   [
+    "pinned_2400",
+    "ondemand"
+   ],
+   [
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ],
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "googlenet-12",
+     1
+    ]
+   ]
+  ],
+  "2": [
+   "rest",
+   [
+    "pinned_2400",
+    "ondemand"
+   ],
+   [
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ],
+    [
+     "googlenet-12",
+     1
+    ]
+   ]
+  ],
+  "3": [
+   "load",
+   [
+    "ondemand",
+    "pinned_2400"
+   ],
+   [
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ]
+   ]
+  ],
+  "4": [
+   "rest",
+   [
+    "pinned_2400",
+    "ondemand"
+   ],
+   [
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ],
+    [
+     "resnet18-v1-7",
+     1
+    ]
+   ]
+  ],
+  "5": [
+   "load",
+   [
+    "ondemand",
+    "pinned_2400"
+   ],
+   [
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ]
+   ]
+  ],
+  "6": [
+   "rest",
+   [
+    "pinned_2400",
+    "ondemand"
+   ],
+   [
+    [
+     "googlenet-12",
+     4
+    ],
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ]
+   ]
+  ],
+  "7": [
+   "load",
+   [
+    "ondemand",
+    "pinned_2400"
+   ],
+   [
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ],
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "googlenet-12",
+     4
+    ]
+   ]
+  ],
+  "8": [
+   "load",
+   [
+    "ondemand",
+    "pinned_2400"
+   ],
+   [
+    [
+     "googlenet-12",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     1
+    ],
+    [
+     "resnet18-v1-7",
+     4
+    ],
+    [
+     "googlenet-12",
+     4
+    ]
+   ]
+  ]
+ }
+}

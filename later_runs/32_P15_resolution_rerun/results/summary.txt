@@ -1,0 +1,30 @@
+records: 168 resolution cells usable of 168; idle windows 4
+idle floor P_r median 1.9496 W (min 1.9227, max 1.9802)
+  model=densenet-12  resolution=128  t1=79.77ms n=3  S4=2.182 Etot4/E1=0.871 Edyn4/E1=1.377
+  model=densenet-12  resolution=160  t1=126.51ms n=3  S4=2.133 Etot4/E1=0.861 Edyn4/E1=1.360
+  model=densenet-12  resolution=224  t1=259.66ms n=3  S4=2.038 Etot4/E1=0.881 Edyn4/E1=1.403
+  model=densenet-12  resolution=32  t1=12.27ms n=3  S4=1.146 Etot4/E1=1.510 Edyn4/E1=2.345
+  model=densenet-12  resolution=48  t1=18.59ms n=3  S4=1.450 Etot4/E1=1.207 Edyn4/E1=1.844
+  model=densenet-12  resolution=64  t1=24.82ms n=3  S4=1.610 Etot4/E1=1.129 Edyn4/E1=1.840
+  model=densenet-12  resolution=96  t1=48.49ms n=3  S4=2.014 Etot4/E1=0.970 Edyn4/E1=1.606
+  model=mobilenetv2-12  resolution=128  t1=11.33ms n=3  S4=2.015 Etot4/E1=0.947 Edyn4/E1=1.557
+  model=mobilenetv2-12  resolution=160  t1=17.62ms n=3  S4=2.086 Etot4/E1=0.818 Edyn4/E1=1.227
+  model=mobilenetv2-12  resolution=224  t1=34.86ms n=3  S4=2.006 Etot4/E1=0.894 Edyn4/E1=1.404
+  model=mobilenetv2-12  resolution=32  t1=2.94ms n=3  S4=1.234 Etot4/E1=1.367 Edyn4/E1=2.035
+  model=mobilenetv2-12  resolution=48  t1=3.83ms n=3  S4=1.381 Etot4/E1=1.189 Edyn4/E1=1.795
+  model=mobilenetv2-12  resolution=64  t1=4.46ms n=3  S4=1.441 Etot4/E1=1.095 Edyn4/E1=1.584
+  model=mobilenetv2-12  resolution=96  t1=7.77ms n=3  S4=1.820 Etot4/E1=0.957 Edyn4/E1=1.472
+  model=resnet18-v1-7  resolution=128  t1=42.73ms n=3  S4=2.067 Etot4/E1=0.851 Edyn4/E1=1.279
+  model=resnet18-v1-7  resolution=160  t1=69.05ms n=3  S4=2.242 Etot4/E1=0.804 Edyn4/E1=1.218
+  model=resnet18-v1-7  resolution=224  t1=130.55ms n=3  S4=2.595 Etot4/E1=0.741 Edyn4/E1=1.179
+  model=resnet18-v1-7  resolution=32  t1=10.73ms n=3  S4=0.863 Etot4/E1=1.569 Edyn4/E1=2.028
+  model=resnet18-v1-7  resolution=48  t1=13.73ms n=3  S4=1.029 Etot4/E1=1.404 Edyn4/E1=1.934
+  model=resnet18-v1-7  resolution=64  t1=16.22ms n=3  S4=1.173 Etot4/E1=1.278 Edyn4/E1=1.788
+  model=resnet18-v1-7  resolution=96  t1=28.85ms n=3  S4=1.738 Etot4/E1=0.976 Edyn4/E1=1.425
+  model=resnet50-v1-7  resolution=128  t1=90.96ms n=3  S4=1.938 Etot4/E1=0.906 Edyn4/E1=1.360
+  model=resnet50-v1-7  resolution=160  t1=149.20ms n=3  S4=2.110 Etot4/E1=0.817 Edyn4/E1=1.212
+  model=resnet50-v1-7  resolution=224  t1=290.11ms n=3  S4=2.252 Etot4/E1=0.835 Edyn4/E1=1.328
+  model=resnet50-v1-7  resolution=32  t1=21.69ms n=3  S4=0.950 Etot4/E1=1.451 Edyn4/E1=1.959
+  model=resnet50-v1-7  resolution=48  t1=27.66ms n=3  S4=1.129 Etot4/E1=1.388 Edyn4/E1=1.965
+  model=resnet50-v1-7  resolution=64  t1=32.07ms n=3  S4=1.230 Etot4/E1=1.229 Edyn4/E1=1.683
+  model=resnet50-v1-7  resolution=96  t1=59.75ms n=3  S4=1.796 Etot4/E1=0.938 Edyn4/E1=1.352
